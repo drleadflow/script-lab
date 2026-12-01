@@ -1,0 +1,36 @@
+{
+  "short": [
+    { "beat": "audience", "ask": "Who is this reel for? Describe the person watching and what they're struggling with right now." },
+    { "beat": "outcome", "ask": "What should they believe or do after watching it?" },
+    { "beat": "hook", "ask": "In one sentence, what's the result, and what made it possible?" },
+    { "beat": "meat", "ask": "Walk me through the three to five things, or the demo step by step. What number proves it worked?" },
+    { "beat": "twist", "ask": "What surprised you, or what do most people get wrong here?" },
+    { "beat": "story", "ask": "Is there a real moment, yours or someone you helped, that shows this working?" },
+    { "beat": "credibility", "ask": "Why should this audience listen to you on this? Pick what fits them." },
+    { "beat": "cta", "ask": "What will you send people who comment, and what one word should they comment?" }
+  ],
+  "long": [
+    { "beat": "audience", "ask": "Who is this video for? Describe the person watching and what they already know." },
+    { "beat": "outcome", "ask": "What should they believe or be able to do by the end?" },
+    { "beat": "opinion", "ask": "What do you believe about this that most people would argue with?" },
+    { "beat": "context", "ask": "What did you do or build that proves it? Give me the number and the timeframe." },
+    { "beat": "stakes", "ask": "What happens to someone who ignores this? What did it cost you or someone you know?" },
+    { "beat": "credibility", "ask": "Why should this audience listen to you on this topic? Pick the credentials that fit them." },
+    { "beat": "story", "ask": "When did you first figure this out? Where were you, what went wrong, what changed after?" },
+    { "beat": "lead_magnet", "ask": "What free thing would help someone apply the first step?" },
+    { "beat": "hedge", "ask": "When does this not work, or who shouldn't do it?" },
+    { "beat": "steps", "ask": "What are the three to seven steps? Let's take them one by one." },
+    { "beat": "step_detail", "ask": "For each step: what exactly do you do, which tool, the mistake people make, and a real example." },
+    { "beat": "outro", "ask": "After this video, what will people still be wondering, and which video of yours answers it?" }
+  ],
+  "voice": [
+    { "beat": "take", "ask": "What's your honest take on this? Just talk it through." },
+    { "beat": "moment", "ask": "Take me to one specific moment with this. Where were you, and what happened?" },
+    { "beat": "decision", "ask": "What did you decide, and what were you thinking at the time?" },
+    { "beat": "outcome", "ask": "How did it turn out?" },
+    { "beat": "wrong", "ask": "Was there a time you got this wrong? What happened?" },
+    { "beat": "changed", "ask": "What do you believe about this now that you didn't before?" },
+    { "beat": "mechanism", "ask": "How would you explain how it actually works to someone new to it?" },
+    { "beat": "permission", "ask": "Is all of that OK to share publicly, or should any of it stay private?" }
+  ]
+}

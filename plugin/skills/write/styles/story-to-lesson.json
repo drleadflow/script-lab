@@ -1,0 +1,122 @@
+{
+ "name": "Story to Lesson",
+ "slug": "story-to-lesson",
+ "kind": "built-in",
+ "formats": [
+  "short"
+ ],
+ "summary": "A one-minute personal story reel that opens on a specific dated or numbered moment from the creator's own life, walks through what it cost them, and lands on one plain rule the viewer can use today. It earns attention by naming real numbers (years, dollars, followers) instead of generic claims, then closing the loop with a single sentence lesson.",
+ "best_for": "Sharing a real turning point, failure, or milestone from your own life or business when you have an exact number or date attached to it and a lesson the viewer can apply right away.",
+ "pace": {
+  "typical_length": "short: 150-320 words / 50-115 s",
+  "sentence_style": "Plain, first-person, past tense for the moment and present tense for the lesson; short sentences stacked back to back; exact numbers instead of round ones; one direct line near the end that could stand alone as the takeaway."
+ },
+ "hooks": [
+  {
+   "pattern": "Time-stamped moment",
+   "how": "Opens on an exact span of time (years ago, an age, a day count) to place the viewer inside a specific memory before any lesson is promised."
+  },
+  {
+   "pattern": "Credibility-before-story disclaimer",
+   "how": "Tells the viewer they should know who's talking before trusting the advice, then uses that permission to walk through a career or life arc."
+  },
+  {
+   "pattern": "Named loss before the lesson",
+   "how": "Lists exactly what was given up (salary, business, relationship) in flat declarative statements before explaining why it was worth it."
+  },
+  {
+   "pattern": "Family-member time marker",
+   "how": "Anchors the story to an age and a specific person (a parent, a relative) calling the creator into a moment that starts the whole arc."
+  },
+  {
+   "pattern": "Self-deprecating flip opener",
+   "how": "Opens with a mock-sincere 'I don't know who needs to hear this' line, then undercuts it with an absurd or oversized claim to earn a laugh before the real point."
+  }
+ ],
+ "structure": {
+  "short": [
+   {
+    "beat": "Moment hook",
+    "share": "0-10%",
+    "what": "State the exact moment in time (a date, an age, a day count) that the story starts from, in one sentence."
+   },
+   {
+    "beat": "Why this is credible",
+    "share": "10-20%",
+    "what": "One line on who you were or what you'd already done, so the story has weight before it unfolds."
+   },
+   {
+    "beat": "The cost or low point",
+    "share": "20-45%",
+    "what": "Name plainly what was risked or lost (money, time, a relationship, a title) without softening it."
+   },
+   {
+    "beat": "The turn",
+    "share": "45-65%",
+    "what": "The decision or event that changed the direction, stated as something that happened, not a feeling."
+   },
+   {
+    "beat": "The lesson",
+    "share": "65-85%",
+    "what": "One plain sentence rule pulled out of the story that the viewer could apply to their own life today."
+   },
+   {
+    "beat": "Close",
+    "share": "85-100%",
+    "what": "A keyword CTA for more, a follow ask, or an invite for the viewer to share their own version in the comments."
+   }
+  ]
+ },
+ "signature_moves": [
+  "Uses exact numbers (years, dollars, followers, day counts) instead of round or vague ones.",
+  "States losses and costs flatly, without apologizing for them.",
+  "Keeps the lesson to one sentence the viewer could repeat to someone else.",
+  "Moves from 'here is what happened' to 'here is what it means' with almost no transition word.",
+  "Ends on an invitation (keyword, follow, comment your version) rather than a hard sell."
+ ],
+ "framing": [
+  "Open on the specific moment, not on the lesson. Let the number do the work.",
+  "Say what you lost or risked before you say what you gained.",
+  "Keep the story in past tense and the lesson in present tense, so the shift is audible.",
+  "One lesson, one sentence. Don't stack three takeaways.",
+  "Never editorialize the moment while you're telling it. Save the meaning for after.",
+  "Close light. A keyword or a follow ask, not a hard pitch."
+ ],
+ "cta": [
+  "Comment a one-word keyword to get the full story, resource, or list.",
+  "Ask the viewer to follow for part two or more of the same.",
+  "Invite the viewer to share their own version of the moment in the comments."
+ ],
+ "questions": {
+  "short": [
+   {
+    "beat": "audience",
+    "ask": "Who is this video for, and what are they struggling with right now?"
+   },
+   {
+    "beat": "moment",
+    "ask": "Think of one real moment from your own life, not a hypothetical. What happened, and when?"
+   },
+   {
+    "beat": "stakes",
+    "ask": "What exact numbers were attached to it? Money, years, followers, days?"
+   },
+   {
+    "beat": "cost",
+    "ask": "What did it cost you? What did you lose or risk?"
+   },
+   {
+    "beat": "turn",
+    "ask": "What was the decision or event where things actually turned?"
+   },
+   {
+    "beat": "lesson",
+    "ask": "What's the one plain rule you'd tell someone else, in a single sentence?"
+   },
+   {
+    "beat": "close",
+    "ask": "What do you want them to do next? Comment a keyword, follow, or just sit with it?"
+   }
+  ]
+ }
+}

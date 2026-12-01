@@ -1,0 +1,146 @@
+{
+ "name": "Live Makeover",
+ "slug": "live-makeover",
+ "kind": "built-in",
+ "formats": [
+  "long"
+ ],
+ "summary": "A real business owner brings their actual numbers on camera and the creator diagnoses the business live, then rewrites the one lever that matters (funnel, offer, script, pricing) in real time before a 90-day before/after reveal. The critique stays warm toward the person even while being blunt about the flaw, and the fix is always drawn or written out loud, not just described.",
+ "best_for": "Use this when you is reviewing or rebuilding a real person's real business, content system, or offer on camera, start to finish, with a before/after reveal, not for a personal essay or a skill tutorial.",
+ "pace": {
+  "typical_length": "26-37 min long-form, most videos land 26-31 min; transcript roughly 4,400-8,100 words",
+  "sentence_style": "Short declarative sentences broken up by longer run-on explanations when teaching a concept; direct address to the subject during the fix, direct address to the audience in the intro/outro voiceover; plain, business-casual vocabulary where any jargon is explained inline."
+ },
+ "hooks": [
+  {
+   "pattern": "Crisis stat cold open",
+   "how": "States one specific, scary number about the subject's situation before introducing who they are."
+  },
+  {
+   "pattern": "Stranger-stakes promise",
+   "how": "Frames the whole video as the creator helping a real stranger, not a hypothetical, raising the stakes of the outcome."
+  },
+  {
+   "pattern": "Pattern-recognition authority stat",
+   "how": "States a specific personal track record number up front as the reason the diagnosis that follows can be trusted."
+  },
+  {
+   "pattern": "Current-vs-goal gap stated early",
+   "how": "States the subject's current number against their stated goal number in one breath, making the whole video's job obvious instantly."
+  },
+  {
+   "pattern": "Blunt income reveal as cold open",
+   "how": "States the subject's exact current number as the very first line, before any name or context."
+  },
+  {
+   "pattern": "Named-founder promise framing",
+   "how": "Promises to help one specific, named founder, turning the video into a single-subject case rather than general advice."
+  }
+ ],
+ "structure": {
+  "long": [
+   {
+    "beat": "Stakes cold open",
+    "share": "0-5%",
+    "what": "A narrator voiceover states the subject's dollar stakes and the creator's own credibility before the subject is shown on camera."
+   },
+   {
+    "beat": "Subject intro interview",
+    "share": "5-20%",
+    "what": "The subject states their business, their current numbers, their goal, and what they believe is stopping them, and why it matters to them personally."
+   },
+   {
+    "beat": "Diagnosis / numbers audit",
+    "share": "20-35%",
+    "what": "The creator pulls up the subject's own numbers (unit economics, close rate, capacity, margin) on a whiteboard or slide and interrogates them live."
+   },
+   {
+    "beat": "Live fix / rebuild",
+    "share": "35-75%",
+    "what": "The creator redesigns the one specific lever that matters, the funnel, the offer, the script, the pricing, the content system, writing or drawing it out loud in real time, naming the single biggest mistake explicitly."
+   },
+   {
+    "beat": "Mid-video CTA",
+    "share": "60-70%",
+    "what": "A soft, low-pressure plug for a free resource (a roadmap, a guide) tied to the topic, framed as a bonus rather than a sales pitch."
+   },
+   {
+    "beat": "Close / reveal",
+    "share": "75-100%",
+    "what": "A time-jump (often 90 days later) reveals hard before/after numbers, the subject reacts, the creator gives one closing compliment or lesson, then an outro CTA."
+   }
+  ]
+ },
+ "signature_moves": [
+  "Walks through the subject's own funnel or numbers live, on a whiteboard or slide, with real edits made on camera",
+  "Has the subject self-diagnose their own weakness before the creator confirms or corrects it",
+  "Names the single biggest lever or mistake explicitly, rather than listing many small ones",
+  "Writes a script (sales script, offer, ad angle) out loud in real time instead of just describing it",
+  "Uses a 90-day time-jump reveal with hard before/after numbers as the payoff",
+  "Reframes a limiting belief the subject holds (pricing fear, ego, over-complication) by name",
+  "Places the subject's business on a named proprietary framework or stage to show them exactly where they are",
+  "Plugs the creator's own free resource softly, mid-episode, without breaking the subject's story"
+ ],
+ "framing": [
+  "Open on the subject's real number or real stakes before any name or backstory.",
+  "Let the subject say what's wrong in their own words before the diagnosis, it earns trust for the correction that follows.",
+  "Find the one lever that matters and fix only that, not a long list of small issues.",
+  "Write or draw the fix out loud, live, instead of summarizing it after the fact.",
+  "Stay warm toward the person even while being blunt about the flaw, frame it as a tweak, not a failure.",
+  "End on real numbers, not a feeling, a before/after reveal is the whole payoff of this format.",
+  "Never invent the subject's numbers, mistakes, or outcome, use only what they actually told you or what actually happened."
+ ],
+ "cta": [
+  "Free resource plug ('it's all free, link below') at low pressure, mid or end of video",
+  "Own-program pitch at the very end, often backed by a short testimonial-style line",
+  "Standard outro: like/subscribe plus a tease of the next real person's episode"
+ ],
+ "questions": {
+  "long": [
+   {
+    "beat": "Audience",
+    "ask": "Who is the real person in this makeover, and who is watching to see themselves in them?"
+   },
+   {
+    "beat": "Subject intro",
+    "ask": "What is this person's actual business, their current real number, and the goal number they told you?"
+   },
+   {
+    "beat": "Their own diagnosis",
+    "ask": "What do they believe, in their own words, is stopping them right now?"
+   },
+   {
+    "beat": "Real numbers",
+    "ask": "What specific numbers (revenue, close rate, margin, capacity) did you actually pull up and look at together?"
+   },
+   {
+    "beat": "The one lever",
+    "ask": "Out of everything wrong, what is the single biggest lever you actually chose to fix, and why that one?"
+   },
+   {
+    "beat": "The live fix",
+    "ask": "What did you actually write, draw, or script with them, step by step, in the room?"
+   },
+   {
+    "beat": "Limiting belief",
+    "ask": "Was there a specific fear or belief they had to let go of, and how did that come up?"
+   },
+   {
+    "beat": "Mid-video offer",
+    "ask": "Is there a resource worth mentioning here, and does it genuinely fit what they're working on?"
+   },
+   {
+    "beat": "The real outcome",
+    "ask": "What actually happened afterward, what are the real before and after numbers?"
+   },
+   {
+    "beat": "Their reaction",
+    "ask": "What did they actually say or do when they saw the result?"
+   },
+   {
+    "beat": "CTA",
+    "ask": "What's the one next step you want viewers to take after watching this person's story?"
+   }
+  ]
+ }
+}

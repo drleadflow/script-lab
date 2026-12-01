@@ -1,0 +1,116 @@
+{
+ "name": "Q&A Clip",
+ "slug": "qa-clip",
+ "kind": "built-in",
+ "formats": [
+  "short"
+ ],
+ "summary": "A clipped interview or trivia exchange where one specific question gets a one-line answer first, then a follow-up digs for the exact number or detail behind it. It plays like a real conversation, not a script, and closes on a line that could stand alone as a quote.",
+ "best_for": "A real interview, podcast clip, or trivia/ranking bit where a specific question gets a specific, surprising answer backed by a real number.",
+ "pace": {
+  "typical_length": "short: 60-250 words / 25-120 s (single exchanges run short; multi-question ranking or trivia compilations run longer)",
+  "sentence_style": "Conversational and clipped, often in fragments; questions are short and direct; answers lead with a number or a flat yes/no before any explanation; casual asides ('holy shit', 'dude') are kept in."
+ },
+ "hooks": [
+  {
+   "pattern": "The question is the whole hook",
+   "how": "Opens on the interviewer's exact question with no preamble, so the viewer is mid-conversation from word one."
+  },
+  {
+   "pattern": "Callback to something specific noticed",
+   "how": "The interviewer references a detail they actually saw (a post, a number, a habit) to prove the question is earned, not generic."
+  },
+  {
+   "pattern": "Flattering claim the subject deflects",
+   "how": "The interviewer states an oversized compliment as fact, which the subject immediately downplays, creating instant tension."
+  },
+  {
+   "pattern": "Countdown trivia challenge",
+   "how": "Frames the whole clip as a percentile test ('top 1%'), then counts down the difficulty with each question, which keeps score for the viewer."
+  },
+  {
+   "pattern": "Direct motive question",
+   "how": "Asks 'why' about a behavior or fear straight out, inviting an answer that names the real, specific reason instead of a general one."
+  }
+ ],
+ "structure": {
+  "short": [
+   {
+    "beat": "Question hook",
+    "share": "0-15%",
+    "what": "The exact question, asked plainly, with no setup."
+   },
+   {
+    "beat": "One-line answer",
+    "share": "15-30%",
+    "what": "A short, direct answer, often a single word or number, before any explanation."
+   },
+   {
+    "beat": "Probing follow-up",
+    "share": "30-55%",
+    "what": "A second question that asks for the specific number, cost, or reason behind the first answer."
+   },
+   {
+    "beat": "Proof or anecdote",
+    "share": "55-80%",
+    "what": "A short real detail (a story, a comparison, a second number) that backs up the answer."
+   },
+   {
+    "beat": "Quotable close",
+    "share": "80-100%",
+    "what": "A single line that sums up the belief, phrased so it could stand alone as a quote."
+   }
+  ]
+ },
+ "signature_moves": [
+  "The interviewer references a specific detail they noticed, not a generic prompt.",
+  "The subject answers with a number or a flat word before explaining anything.",
+  "Every number gets a 'why' or 'how' follow-up immediately after it lands.",
+  "Rapid-fire or ranking formats repeat the same question-answer unit several times in one clip.",
+  "The clip ends on the line, not on a wrap-up or a goodbye."
+ ],
+ "framing": [
+  "Keep the question short, specific, and real. No hypotheticals.",
+  "Let the first answer be one sentence, or less.",
+  "Follow every number with a 'why' or a 'how', not a new topic.",
+  "Don't let the subject explain past the point where the number already made it clear.",
+  "End on the line someone would screenshot, not on a summary."
+ ],
+ "cta": [
+  "Usually none. The clip ends on the quotable line itself.",
+  "Trivia and ranking formats ask the viewer to comment their score or answer.",
+  "Occasionally a plain follow ask for more of the same."
+ ],
+ "questions": {
+  "short": [
+   {
+    "beat": "audience",
+    "ask": "Who is this clip for, and who would actually ask you this question?"
+   },
+   {
+    "beat": "question",
+    "ask": "What's the exact question someone would ask you about this?"
+   },
+   {
+    "beat": "answer",
+    "ask": "What's your one-sentence answer, before any explanation?"
+   },
+   {
+    "beat": "number",
+    "ask": "What's the specific number behind that answer? Cost, time, results?"
+   },
+   {
+    "beat": "why",
+    "ask": "Why does that number matter, in one line?"
+   },
+   {
+    "beat": "proof",
+    "ask": "Is there a short real story or detail that proves it?"
+   },
+   {
+    "beat": "close",
+    "ask": "What's the line you'd want someone to screenshot, to end on?"
+   }
+  ]
+ }
+}

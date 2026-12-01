@@ -1,0 +1,112 @@
+{
+ "name": "Hot Take",
+ "slug": "hot-take",
+ "kind": "built-in",
+ "formats": [
+  "short"
+ ],
+ "summary": "A fast, casual-address reel that opens on a flat contrarian claim with no setup, names the belief it disagrees with, backs it with one real number or named example, and closes on a command instead of a question. The direct 'bro/dude' tone and the confession of having once believed the wrong thing are what make the disagreement feel earned instead of preachy.",
+ "best_for": "Disagreeing with a popular belief, trend, or piece of advice in your field when you have one real number, name, or personal reversal to back the claim.",
+ "pace": {
+  "typical_length": "short: 60-220 words / 30-90 s",
+  "sentence_style": "Casual, direct address ('bro', 'dude') used almost like punctuation; short declarative sentences; the claim comes before any reasoning; mild profanity allowed; closes on an imperative, not a question."
+ },
+ "hooks": [
+  {
+   "pattern": "Direct accusation opener",
+   "how": "Tells the viewer plainly that they were misled, before naming what the real thing is, which creates immediate stakes."
+  },
+  {
+   "pattern": "Flat doom claim about a trend",
+   "how": "States that an entire group or trend is about to end, with no softening, before explaining why."
+  },
+  {
+   "pattern": "Direct-address myth correction",
+   "how": "Opens with a casual 'dude' or 'bro' aimed straight at the viewer, paired with a claim that flips what most people assume is true."
+  },
+  {
+   "pattern": "Numbers-contradict-the-assumption",
+   "how": "Names real people or companies and their real follower or revenue numbers side by side to prove a widely held assumption wrong."
+  },
+  {
+   "pattern": "Self-indicting confession opener",
+   "how": "Admits the whole audience, including the creator, wasted time on something, which disarms the viewer before the correction lands."
+  }
+ ],
+ "structure": {
+  "short": [
+   {
+    "beat": "Flat claim",
+    "share": "0-10%",
+    "what": "The contrarian claim, stated plainly, with no setup or qualifier."
+   },
+   {
+    "beat": "Name the wrong belief",
+    "share": "10-25%",
+    "what": "One line naming what most people currently believe or do, so the disagreement has a clear target."
+   },
+   {
+    "beat": "Proof",
+    "share": "25-70%",
+    "what": "A real number, named person, or company that backs the claim, broken down in plain terms."
+   },
+   {
+    "beat": "Personal reversal",
+    "share": "70-85%",
+    "what": "An admission that the creator used to believe the wrong thing too, which builds trust before the close."
+   },
+   {
+    "beat": "Command close",
+    "share": "85-100%",
+    "what": "A direct instruction for what the viewer should do or stop doing now, not a question or a soft ask."
+   }
+  ]
+ },
+ "signature_moves": [
+  "Casual direct address ('bro', 'dude') used throughout, almost like a verbal tic.",
+  "The claim always comes before any explanation, never after.",
+  "Backs the claim with one real number, name, or company rather than a vague trend.",
+  "Admits a past wrong belief to earn the right to correct the viewer's.",
+  "Ends on a command or imperative, not a CTA pitch."
+ ],
+ "framing": [
+  "Open with the flat claim. No warm-up, no 'let me explain'.",
+  "Name the common belief you're disagreeing with in one line.",
+  "Prove it with one real number, name, or company, not a vibe.",
+  "Keep the tone like venting to a friend. Casual words are fine.",
+  "Admit you used to believe the wrong thing too, if it's true.",
+  "Close on a command. Tell them what to do, don't ask them to agree."
+ ],
+ "cta": [
+  "Usually none. The video ends on the command itself.",
+  "Occasionally a plain follow ask for more takes like this."
+ ],
+ "questions": {
+  "short": [
+   {
+    "beat": "audience",
+    "ask": "Who is this for, and what do they currently believe that's wrong?"
+   },
+   {
+    "beat": "claim",
+    "ask": "What's the flat, one-line claim you'd open with?"
+   },
+   {
+    "beat": "belief",
+    "ask": "What's the common belief or trend you're disagreeing with?"
+   },
+   {
+    "beat": "proof",
+    "ask": "What real number, name, or example proves your claim?"
+   },
+   {
+    "beat": "reversal",
+    "ask": "Did you used to believe the wrong thing too? What changed your mind?"
+   },
+   {
+    "beat": "command",
+    "ask": "What's the one command you want them to walk away with?"
+   }
+  ]
+ }
+}

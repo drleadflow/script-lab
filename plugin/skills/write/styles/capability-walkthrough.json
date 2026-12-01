@@ -1,0 +1,160 @@
+{
+ "name": "New Capability Walkthrough",
+ "slug": "capability-walkthrough",
+ "kind": "built-in",
+ "formats": [
+  "long"
+ ],
+ "summary": "A capability walkthrough opens on a new tool, feature, or repo and names the one problem it just solved, then proves it with a live, on-screen build or demo instead of a slideshow. It closes by naming the exact next video or resource that takes the viewer one level deeper.",
+ "best_for": "Use this style when a new tool, model, integration, or repo just shipped and you want to show exactly what it unlocks and how to set it up, step by step, on screen.",
+ "pace": {
+  "typical_length": "5 to 30 minutes long form, roughly 1,100 to 7,800 words of transcript; most land 15 to 22 minutes / 3,000 to 4,200 words",
+  "sentence_style": "Short declarative setup lines, then longer run-on sentences while narrating a live action on screen; frequent direct address ('I'll show you', 'watch this', 'let's dive straight in'); technical terms get one plain comparison on the spot instead of being left undefined."
+ },
+ "hooks": [
+  {
+   "pattern": "Mid-action cold open",
+   "how": "Opens already inside a live demo in progress, so the first line is proof, not setup."
+  },
+  {
+   "pattern": "Named-villain problem frame",
+   "how": "Turns the common failure mode of a tool or workflow into a named recurring enemy, then promises the system that beats it."
+  },
+  {
+   "pattern": "Breaking-capability claim",
+   "how": "States plainly that a tool just gained a capability it previously lacked, framing the video as catching the viewer up on something new."
+  },
+  {
+   "pattern": "Personal-stakes teaser",
+   "how": "Opens with a real, personal, higher-stakes use of the tool (real money, real workflow) to make the walkthrough feel consequential rather than theoretical."
+  },
+  {
+   "pattern": "Direct free-value promise",
+   "how": "States the exact cost or limit being removed (free, $0, unlimited) in the first line, leading with the economic hook before the mechanism."
+  }
+ ],
+ "structure": {
+  "long": [
+   {
+    "beat": "Cold open proof or named problem",
+    "share": "0-6%",
+    "what": "Opens already mid-demo, or names the specific failure/limit/cost everyone hits with the current way of doing things, before any setup."
+   },
+   {
+    "beat": "Promise + roadmap",
+    "share": "6-12%",
+    "what": "States exactly what the viewer will be able to do by the end and, when the system has multiple parts, previews how many pieces or levels it will cover; often followed by a sponsor mention right here."
+   },
+   {
+    "beat": "Why the old way breaks",
+    "share": "12-22%",
+    "what": "Explains the mechanism of the problem in plain terms, sometimes with one analogy (model vs. harness, brain vs. body), so the fix that follows feels earned rather than assumed."
+   },
+   {
+    "beat": "Live build, part 1",
+    "share": "22-45%",
+    "what": "Screen-recorded setup of the new capability, narrated step by step in real time; each sub-step is introduced with a short verbal marker ('first,' 'so the first thing we need to do is') before switching application or tab."
+   },
+   {
+    "beat": "Re-hook / escalation",
+    "share": "45-55%",
+    "what": "Pauses to flag the most surprising or highest-leverage part of what was just shown, resetting attention before going deeper."
+   },
+   {
+    "beat": "Live build, part 2 / advanced layer",
+    "share": "55-78%",
+    "what": "Extends the same demo into a harder or more advanced use of the capability, often introducing a second tool or system that stacks on top of the first."
+   },
+   {
+    "beat": "Proof / result",
+    "share": "78-88%",
+    "what": "Shows the finished output on screen (the built thing, the final number, the rendered result) as the payoff of the whole walkthrough."
+   },
+   {
+    "beat": "Limitations and honest caveats",
+    "share": "88-93%",
+    "what": "States plainly what the tool still can't do, platform or early-access limits, or a disclaimer, before closing."
+   },
+   {
+    "beat": "CTA + next-video tease",
+    "share": "93-100%",
+    "what": "Asks for a specific comment/engagement action and names the exact follow-up video that goes one level deeper into the same system."
+   }
+  ]
+ },
+ "signature_moves": [
+  "Opens mid-action or mid-demo instead of with scene-setting",
+  "Names the recurring problem or failure mode as a character or villain the system defeats",
+  "Previews the walkthrough as a numbered set of levels, layers, or techniques before teaching begins",
+  "Uses one plain analogy to explain an abstract mechanism (model vs. harness, brain vs. body)",
+  "Narrates every click and tab switch out loud while the screen recording plays",
+  "Plugs the sponsor once, briefly, right after the promise, then returns cleanly to the demo",
+  "Shows the finished output on screen as proof instead of only describing it",
+  "States an honest limitation or caveat before the close, instead of overselling",
+  "Ends by naming one specific next video that goes deeper into the same system"
+ ],
+ "framing": [
+  "Open already inside the demo or already naming the problem, never with throat-clearing or a long intro.",
+  "Give the fix a plain name (a system, a monster, a harness) so the mechanism is memorable, not just explained once.",
+  "Preview how many parts or levels the walkthrough has before starting, so the viewer knows how far there is to go.",
+  "Use one plain comparison per technical idea instead of jargon, and define new terms the moment they appear.",
+  "Narrate the screen like a tour guide: say what you are about to click before you click it.",
+  "Treat a demo's result as the actual proof; show the rendered output, the finished build, or the number on screen rather than asserting it worked.",
+  "Admit the real limits of the tool near the end instead of pretending it is finished or perfect.",
+  "Close with one specific next step: a named follow-up video or a concrete thing to try, not a vague sign-off."
+ ],
+ "cta": [
+  "Comment a specific word or phrase to signal interest in a deeper follow-up or workshop",
+  "Link in the description to download the free package, repo, or resource shown in the demo",
+  "Point to one named next video that continues the same system at a harder level",
+  "Mid-video sponsor mention tied directly to the tool being demoed, then straight back into the build"
+ ],
+ "questions": {
+  "long": [
+   {
+    "beat": "Audience",
+    "ask": "Who is this video for, and what are they currently stuck doing the slow or manual way?"
+   },
+   {
+    "beat": "Cold open",
+    "ask": "What's the one moment of this capability working that you could show in the first few seconds?"
+   },
+   {
+    "beat": "Named problem",
+    "ask": "What's the specific failure or limit people keep running into right now, and is there a simple name for it?"
+   },
+   {
+    "beat": "Promise and roadmap",
+    "ask": "By the end of this video, what will the viewer be able to do, and does it break into clear steps or levels?"
+   },
+   {
+    "beat": "Why it breaks",
+    "ask": "What's the plain-language reason the old way fails, and is there a simple comparison that explains it?"
+   },
+   {
+    "beat": "Live build part 1",
+    "ask": "What's the first thing you'd actually click or set up on screen, step by step?"
+   },
+   {
+    "beat": "Escalation",
+    "ask": "What's the single most surprising or highest-leverage part of this to pause on mid-video?"
+   },
+   {
+    "beat": "Live build part 2",
+    "ask": "What's the more advanced version or second layer you'd stack on top once the basics work?"
+   },
+   {
+    "beat": "Proof",
+    "ask": "What finished output, number, or result can you actually show on screen as proof it worked?"
+   },
+   {
+    "beat": "Limitations",
+    "ask": "What does this still not do well, or what caveat should people know before they rely on it?"
+   },
+   {
+    "beat": "CTA",
+    "ask": "What's the one thing you want viewers to comment or click, and what's the next video this leads into?"
+   }
+  ]
+ }
+}

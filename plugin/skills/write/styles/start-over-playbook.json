@@ -1,0 +1,160 @@
+{
+ "name": "Start-Over Playbook",
+ "slug": "start-over-playbook",
+ "kind": "built-in",
+ "formats": [
+  "long"
+ ],
+ "summary": "The start-over playbook reframes advice as a sequential rebuild plan: if the creator lost everything today, here is the exact order they would install it again from zero. Each step opens with a stat-stack credibility claim, names a numbered system, hands over the literal prompt or action to copy, then proves it with a personal result before moving to the next step.",
+ "best_for": "Use this style when you want to repackage a body of knowledge (a business system, a learning path, a personal brand, a content pipeline) as a rebuild-from-scratch roadmap that feels earned, numbered, and copyable rather than a generic listicle.",
+ "pace": {
+  "typical_length": "long: 10-37 min typical, one 65 min outlier; 2,100-6,000 words transcript is the normal range (median around 4,000 words), with a few dense curriculum-style videos running 8,000-12,000 words",
+  "sentence_style": "Short, confident, present-tense declarative sentences spoken directly at 'you'; steps are labeled out loud ('Step one... Step two... System three...'); rhetorical questions used to pivot between steps; real dollar figures, follower counts, and years-in-business are repeated almost like taglines; one mechanical metaphor (machine, car, engine, operating system) carries the whole framework; each step closes with either a verbatim AI prompt to copy or a one-line personal proof point."
+ },
+ "hooks": [
+  {
+   "pattern": "Personal stat-stack system claim",
+   "how": "Opens by naming the system as the literal engine behind a real number (a company's revenue, a follower count, a results figure) before any teaching starts, so the system reads as proven rather than theoretical."
+  },
+  {
+   "pattern": "Broken-state naming hook",
+   "how": "Names the exact pain the audience is stuck in using their own words before promising the fix, so the video reads as a diagnosis first, not a lecture."
+  },
+  {
+   "pattern": "Contrarian correction hook",
+   "how": "States what a respected authority (a company, an industry, past-self) just stopped doing or got wrong, creating curiosity about the replacement approach."
+  },
+  {
+   "pattern": "Rhetorical money-question hook",
+   "how": "Opens with a direct question about what actually produces the outcome viewers care about, immediately followed by real behind-the-scenes numbers as the answer's proof."
+  },
+  {
+   "pattern": "Promise-with-deadline hook",
+   "how": "Names a short, specific time window and claims it is enough to change the viewer's entire situation, creating urgency without a sales pitch yet."
+  },
+  {
+   "pattern": "Rebuild-from-zero roadmap callback",
+   "how": "Promises a staged roadmap explicitly framed as starting from nothing, used as a recurring proof beat mid-video as well as a hook, reinforcing the 'start over' premise."
+  }
+ ],
+ "structure": {
+  "long": [
+   {
+    "beat": "Hook: broken state or stat-stack claim",
+    "share": "0-5%",
+    "what": "Names the audience's stuck point or opens with a real number tied to the system, before any explanation of what the system is."
+   },
+   {
+    "beat": "Premise: the start-over reframe",
+    "share": "5-12%",
+    "what": "States the video's core conceit directly: if I had to rebuild this from zero/scratch, here is the exact order I'd do it in, and previews how many steps or systems are coming."
+   },
+   {
+    "beat": "Step 1: foundation step",
+    "share": "12-22%",
+    "what": "The first rebuild step is almost always identity or audit work (pick your one word, find your edge, set your vision) done before any tactics, framed as the step everyone skips."
+   },
+   {
+    "beat": "Step 2-3: mechanism steps",
+    "share": "22-45%",
+    "what": "Each step is named, explained with one plain analogy, and handed over as a literal copyable action, most often a verbatim AI prompt the viewer can paste, followed by a personal result or before/after as proof."
+   },
+   {
+    "beat": "Mid-video resource plug",
+    "share": "45-58%",
+    "what": "Pauses to offer a free guide, workbook, or scorecard (often framed as self-rate 1-5 across N steps) tied to the exact framework being taught, with a link-in-description or DM-a-keyword call."
+   },
+   {
+    "beat": "Step 4-5: scaling/leverage steps",
+    "share": "58-75%",
+    "what": "Moves from individual action to systems that run without the creator: delegation, automation, hiring, or compounding mechanisms, each still tied to a named step and a real number."
+   },
+   {
+    "beat": "Final/hardest step: the capstone test",
+    "share": "75-85%",
+    "what": "Lands on the most advanced or highest-stakes step, often framed as a single test question (would this survive 30 days without you, what's the one decision only you can make) that proves whether the system actually works."
+   },
+   {
+    "beat": "Recap by name",
+    "share": "85-93%",
+    "what": "Rattles through every step or system by its label in rapid succession, turning the whole video into something memorable in one breath."
+   },
+   {
+    "beat": "CTA + next video tease",
+    "share": "93-100%",
+    "what": "Asks for a specific comment (a word, an answer to a direct question), repeats the DM-keyword or link offer for the free resource, and names the exact next video to watch."
+   }
+  ]
+ },
+ "signature_moves": [
+  "Reframes the whole video around a 'start from zero/scratch' premise instead of a plain tips list, which turns generic advice into a sequenced rebuild plan",
+  "Opens with a real personal number (revenue, followers, years, views) as instant proof the system isn't theoretical",
+  "Packages the plan into a named, numbered system (five systems, seven steps, three questions) with a one-or-two-word label for each step",
+  "Hands over the literal prompt or script to copy at each step, not just the concept behind it",
+  "Uses one mechanical metaphor for the whole system (a car, an engine, a machine, an operating system) and returns to it throughout",
+  "Backs nearly every step with a real personal before/after, dollar figure, or timestamped result instead of a hypothetical example",
+  "Plugs a free, self-scoring guide or workbook mid-video that mirrors the exact step structure of the video itself",
+  "Closes on a single hard test question that functions as the whole video's final exam, then recaps every step by name in one fast pass"
+ ],
+ "framing": [
+  "Frame the video as a rebuild from zero, not a tips list: tell viewers what order you would install everything in if you lost it all today.",
+  "Open with a real, specific number before any teaching begins, so the system reads as earned rather than theoretical.",
+  "Give every step a short name or label, not just a number, so the framework is quotable and recappable.",
+  "Hand over the literal thing to copy at each step (a prompt, a script, a question to ask) instead of only describing the idea.",
+  "Use one simple mechanical metaphor for the whole system and keep returning to it instead of introducing new metaphors per step.",
+  "Prove each step with a real personal result, not a hypothetical, even if the result has to stay a placeholder number.",
+  "Put the hardest, highest-stakes step last, framed as a single test question that proves whether the whole system actually works.",
+  "Always close by naming every step again in one breath, then give one specific next action (a comment prompt, a DM keyword, or a named next video)."
+ ],
+ "cta": [
+  "Leave a comment naming which step you're starting with or what you're going to delete/change this week",
+  "DM a specific keyword on Instagram to get the full playbook, prompt pack, or company OS sent over",
+  "Click the free guide/workbook link in the description, self-score across the steps shown, and find out exactly where the leak is",
+  "Subscribe and watch one specific next video that continues the system",
+  "Apply or join a paid program/cohort via the link, framed as the next step after the free resource"
+ ],
+ "questions": {
+  "long": [
+   {
+    "beat": "Audience",
+    "ask": "Who is this rebuild for, and what's the one thing they're currently stuck on or burned out by?"
+   },
+   {
+    "beat": "Hook",
+    "ask": "What's the one real number (results, followers, years, revenue) that proves this system actually works?"
+   },
+   {
+    "beat": "Premise",
+    "ask": "If you lost everything and had to rebuild this from zero tomorrow, how many steps would it take, and what would you call each one?"
+   },
+   {
+    "beat": "Step 1",
+    "ask": "What's the foundational step everyone skips, and what does it look like to actually do it?"
+   },
+   {
+    "beat": "Each mechanism step",
+    "ask": "For each step: what's the plain-language claim, the exact prompt or action to copy, and the personal before/after that proves it?"
+   },
+   {
+    "beat": "Mid-video resource",
+    "ask": "Do you have a free guide, checklist, or scorecard that mirrors this exact framework to offer halfway through?"
+   },
+   {
+    "beat": "Scaling steps",
+    "ask": "Which steps turn this from something you do yourself into something that runs without you?"
+   },
+   {
+    "beat": "Capstone test",
+    "ask": "What's the single hardest test question that proves whether someone actually built this system or just watched the video?"
+   },
+   {
+    "beat": "Recap",
+    "ask": "If you had to name every step in one fast breath at the end, what's the list?"
+   },
+   {
+    "beat": "CTA",
+    "ask": "What's the one comment, DM keyword, or next video you want people to act on?"
+   }
+  ]
+ }
+}

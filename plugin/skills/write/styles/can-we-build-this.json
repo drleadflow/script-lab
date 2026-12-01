@@ -1,0 +1,117 @@
+{
+ "name": "Can We Build This",
+ "slug": "can-we-build-this",
+ "kind": "built-in",
+ "formats": [
+  "short"
+ ],
+ "summary": "A running-series reel that names an expensive guru, course, or company, mocks what it actually costs, then walks through building a cheaper DIY version with an AI agent step by step. It closes by comparing the real price to the DIY cost and asking the viewer to follow instead of pay.",
+ "best_for": "Taking apart an expensive tool, course, or service in your space and showing the AI-agent version anyone can build for a fraction of the price.",
+ "pace": {
+  "typical_length": "short: 170-240 words / 50-80 s",
+  "sentence_style": "Fast, mocking, and plain, like roasting a friend; short punchy reactions ('please', 'bro', 'dude') dropped between build steps; 'next prompt' or numbered transitions; a running episode number ties each video to the series."
+ },
+ "hooks": [
+  {
+   "pattern": "Tech swap-in mock",
+   "how": "Says a guru or coach was just replaced by an AI tool, framing the whole video as the proof."
+  },
+  {
+   "pattern": "Episode challenge line",
+   "how": "A recurring 'can we build this ourselves' line, sometimes numbered as an episode, that turns the mockery into a build."
+  },
+  {
+   "pattern": "Mock accusation hook",
+   "how": "Opens by accusing a group (vibe coders, AI builders) of quietly taking down an expensive incumbent."
+  },
+  {
+   "pattern": "Direct warning to the viewer",
+   "how": "Opens by telling the viewer not to trust the person selling the expensive version."
+  },
+  {
+   "pattern": "Cost-dismissal line",
+   "how": "States plainly that the viewer doesn't need to pay for the expensive version, used as both hook and recurring refrain."
+  }
+ ],
+ "structure": {
+  "short": [
+   {
+    "beat": "Mock hook naming the target",
+    "share": "0-10%",
+    "what": "Names the expensive guru, course, or company and the thing people pay for, often with a one-line insult."
+   },
+   {
+    "beat": "Reveal the real cost",
+    "share": "10-20%",
+    "what": "States the actual price tag, usually followed by a sarcastic one-word reaction."
+   },
+   {
+    "beat": "Pivot to the challenge",
+    "share": "20-25%",
+    "what": "A 'can we just build this ourselves' line, sometimes numbered as an episode, that turns the mockery into a build."
+   },
+   {
+    "beat": "Step-by-step build",
+    "share": "25-80%",
+    "what": "Names each tool, connector, or data source by category, then gives the exact prompt to paste into the AI agent, moving prompt by prompt."
+   },
+   {
+    "beat": "Cost comparison punchline",
+    "share": "80-90%",
+    "what": "States what the DIY build actually cost or took to set up, set against the original price tag."
+   },
+   {
+    "beat": "Follow CTA",
+    "share": "90-100%",
+    "what": "Tells the viewer not to pay the guru or company and to follow instead for the free version."
+   }
+  ]
+ },
+ "signature_moves": [
+  "Runs as a numbered episode series with a recurring premise.",
+  "Names tools and connectors by category (a data provider, an MCP tool) rather than pitching a single brand.",
+  "Gives the exact prompt to paste, one prompt per build step.",
+  "States a real setup time in minutes against a real price tag.",
+  "Ends on the same tagline each time, needling the expensive option and pointing at the free alternative."
+ ],
+ "framing": [
+  "Open on the target and the price before any build talk.",
+  "Make the cost comparison concrete: a real number against a real number.",
+  "Walk the build in the order a viewer would actually do it, one prompt at a time.",
+  "Keep the mockery short and get back to the build fast.",
+  "Close on the same free-alternative line every time so it reads as a series.",
+  "Name the category of tool, not a single sponsor."
+ ],
+ "cta": [
+  "Don't pay the guru or the company, follow for the free build.",
+  "Sometimes adds a comment-keyword ask for the full prompt or guide."
+ ],
+ "questions": {
+  "short": [
+   {
+    "beat": "audience",
+    "ask": "Who pays for the expensive version of this, and what do they actually get for the money?"
+   },
+   {
+    "beat": "cost",
+    "ask": "What's the real price tag? Give me the exact number."
+   },
+   {
+    "beat": "tools",
+    "ask": "What would the DIY build need? Name the AI agent and 2 or 3 tools or data sources it connects to."
+   },
+   {
+    "beat": "steps",
+    "ask": "Walk me through the build in order. What's the first prompt, then the next one?"
+   },
+   {
+    "beat": "setup",
+    "ask": "How long did it actually take to set up, and what did it cost you?"
+   },
+   {
+    "beat": "close",
+    "ask": "What's the line you want to end on, telling people not to pay for the real thing?"
+   }
+  ]
+ }
+}

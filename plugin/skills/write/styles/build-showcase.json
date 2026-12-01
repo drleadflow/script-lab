@@ -1,0 +1,112 @@
+{
+ "name": "Build Showcase",
+ "slug": "build-showcase",
+ "kind": "built-in",
+ "formats": [
+  "short"
+ ],
+ "summary": "A short reel where the creator opens with a build claim or a one-line credential, then walks the camera through a tool, dashboard, or AI skill they made, naming each part as they go. It closes by promising the exact prompt, skill, or guide to anyone who comments a keyword.",
+ "best_for": "Showing off a finished AI tool, dashboard, or skill built for your own work, when the proof is watching it run on screen rather than a slide explaining it.",
+ "pace": {
+  "typical_length": "short: 130-230 words / 35-90 s",
+  "sentence_style": "Plain and conversational, narrated like a screen tour: 'here I have', 'then it will', 'now I can see'; a short claim or credential up front, one problem line, then a run of named steps or components read off the screen."
+ },
+ "hooks": [
+  {
+   "pattern": "Direct build claim",
+   "how": "Line 1 states flatly that something was built, naming it as a skill, system, or tool before any context is given."
+  },
+  {
+   "pattern": "Past-job credibility opener",
+   "how": "Opens with a prior job or background at a known company to earn the right to the build that follows."
+  },
+  {
+   "pattern": "Status or flow claim",
+   "how": "A blunt personal-state line that frames the build as the reason for that state, before showing anything."
+  },
+  {
+   "pattern": "Relatable complaint about AI",
+   "how": "Names a shared annoyance with AI tools in a joking tone, then pivots to the fix that was built for it."
+  },
+  {
+   "pattern": "What-if premise",
+   "how": "Poses an appealing hypothetical, then reveals the build that makes it real."
+  }
+ ],
+ "structure": {
+  "short": [
+   {
+    "beat": "Build claim or credibility hook",
+    "share": "0-10%",
+    "what": "Opens with a direct claim about something built, or a one-line credential (a past job, years of experience, a prior skill that worked), before any teaching starts."
+   },
+   {
+    "beat": "Problem the build solves",
+    "share": "10-20%",
+    "what": "Names the annoying task or gap in one sentence so the viewer feels the need before seeing the fix."
+   },
+   {
+    "beat": "Guided tour of the build",
+    "share": "20-70%",
+    "what": "Walks the screen recording of the tool, dashboard, or skill, naming each component or step in order as plain narration, not a tutorial voice."
+   },
+   {
+    "beat": "Result or outcome line",
+    "share": "70-85%",
+    "what": "States what changed because of the build in one sentence, usually one number or one clear before/after, without over-explaining."
+   },
+   {
+    "beat": "Keyword close",
+    "share": "85-100%",
+    "what": "Asks the viewer to comment one word to get the skill, prompt, or guide; sometimes adds a follow request first."
+   }
+  ]
+ },
+ "signature_moves": [
+  "Narrates the screen like a tour, naming each part as the camera lands on it.",
+  "Opens with a one-line credential or personal stat before ever mentioning the build.",
+  "Names the exact tool stack (the model, the app, the connector) instead of saying 'AI' in general.",
+  "States one outcome number instead of a list of vague benefits.",
+  "Closes on the same keyword-for-skill offer almost every time."
+ ],
+ "framing": [
+  "Earn the credential line before the build, not after.",
+  "Name what you built in one sentence before showing it.",
+  "Describe the screen as it moves, not as a finished idea explained from memory.",
+  "Give one outcome number, not a list of benefits.",
+  "Keep the ask to one keyword and one sentence.",
+  "Don't repeat 'let me show you' more than once in a script."
+ ],
+ "cta": [
+  "Comment a one-word keyword tied to the build to get the skill, prompt, or template.",
+  "Sometimes add a follow request before the keyword ask."
+ ],
+ "questions": {
+  "short": [
+   {
+    "beat": "audience",
+    "ask": "Who is this video for, and what task were they stuck doing before this build?"
+   },
+   {
+    "beat": "credibility",
+    "ask": "What's the one line that proves you know this problem: a past job, years doing it, or a result?"
+   },
+   {
+    "beat": "the build",
+    "ask": "What did you actually build? Name it in one sentence."
+   },
+   {
+    "beat": "walkthrough",
+    "ask": "Walk me through it like you're narrating the screen. What are the 3 to 5 parts, in order?"
+   },
+   {
+    "beat": "outcome",
+    "ask": "What changed because of it? Give me one number or one before/after."
+   },
+   {
+    "beat": "close",
+    "ask": "What would you send someone who comments a keyword, and what's the keyword?"
+   }
+  ]
+ }
+}

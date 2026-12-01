@@ -1,0 +1,115 @@
+{
+ "name": "Quick How-To",
+ "slug": "quick-how-to",
+ "kind": "built-in",
+ "formats": [
+  "short"
+ ],
+ "summary": "A screen-recording style reel that opens on a hidden problem or capability and a speed promise, then walks through the fix as a tight chain of literal clicks and taps, each one starting with an imperative verb. It shows the result once before closing on a keyword comment for the full setup.",
+ "best_for": "Any single fix, setting, or workflow you can show end to end on screen in under a minute, where the steps themselves are the whole video.",
+ "pace": {
+  "typical_length": "short: 90-200 words / 30-62s",
+  "sentence_style": "Short imperative clauses stacked back to back ('go to', 'click', 'paste', 'type'); named UI locations exactly as they appear on screen; one line of setup before the steps and one line of payoff after; same CTA phrasing almost every time."
+ },
+ "hooks": [
+  {
+   "pattern": "Hidden problem plus a speed promise",
+   "how": "Names a risk or exposure the viewer didn't know about, then promises to fix it in a short, specific amount of time before explaining anything."
+  },
+  {
+   "pattern": "Direct address, imperative open",
+   "how": "Skips the setup line entirely and opens on the first literal click, which reads like the video already started recording the screen."
+  },
+  {
+   "pattern": "Do this one thing first",
+   "how": "Names the bigger task the viewer is about to do, then interrupts it with one small precaution to take before doing it."
+  },
+  {
+   "pattern": "Capability reveal plus a process tag",
+   "how": "States a new capability as already possible with zero prerequisites, then labels what follows as 'the full process,' signaling a clean step list is coming."
+  },
+  {
+   "pattern": "Shared frustration leads to the fix",
+   "how": "Describes a small everyday frustration the viewer has felt, then promises the fix is finally here, which earns the next line before any instructions start."
+  }
+ ],
+ "structure": {
+  "short": [
+   {
+    "beat": "Problem hook",
+    "share": "0-15%",
+    "what": "Name the hidden problem or new capability, with a promise of how fast the fix is."
+   },
+   {
+    "beat": "Setup",
+    "share": "10-15%",
+    "what": "One line naming the tool or scenario the steps take place in."
+   },
+   {
+    "beat": "Steps",
+    "share": "55-70%",
+    "what": "A tight chain of literal actions, each starting with an imperative verb, in the exact order the viewer would do them."
+   },
+   {
+    "beat": "Payoff",
+    "share": "5-10%",
+    "what": "A quick look at the finished result on screen."
+   },
+   {
+    "beat": "Keyword close",
+    "share": "5-10%",
+    "what": "Comment a single keyword to get the setup video, prompt, or files sent directly."
+   }
+  ]
+ },
+ "signature_moves": [
+  "Every step opens with an imperative verb: go, click, paste, type, drag.",
+  "Named UI locations exactly as they appear on screen (Settings, Connectors, Memory), so it reads like a literal recording.",
+  "One beat shows the finished result briefly, right before the close.",
+  "Promises a specific short time in the hook ('in the next thirty seconds').",
+  "Closes on near-identical CTA phrasing across almost every video."
+ ],
+ "framing": [
+  "Open on the problem or capability the viewer didn't know about, not on the tool's name.",
+  "Promise a short, specific amount of time before explaining anything.",
+  "Write every step as a literal screen action: where to click, what to paste, what to type.",
+  "Keep each step to one clause; stack them back to back with no filler sentence between.",
+  "Show the result once, briefly, right before the CTA, instead of describing it."
+ ],
+ "cta": [
+  "Comment a single keyword to get the setup video, prompt, or files sent directly.",
+  "Or tell them to follow for more and save the video for later."
+ ],
+ "questions": {
+  "short": [
+   {
+    "beat": "audience",
+    "ask": "Who is this for, and what are they about to do when they hit this problem?"
+   },
+   {
+    "beat": "problem",
+    "ask": "What's the mistake or hidden risk they don't know they have?"
+   },
+   {
+    "beat": "promise",
+    "ask": "How fast can you actually fix it? Give me a real number of seconds or minutes."
+   },
+   {
+    "beat": "scenario",
+    "ask": "What tool or screen does this happen in?"
+   },
+   {
+    "beat": "steps",
+    "ask": "Walk me through every click and tap, in the exact order, the way you'd actually do it."
+   },
+   {
+    "beat": "result",
+    "ask": "What does it look like once it's done? What changed on screen?"
+   },
+   {
+    "beat": "close",
+    "ask": "What keyword do you want people to comment, and what do you send them back?"
+   }
+  ]
+ }
+}

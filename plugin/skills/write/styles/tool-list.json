@@ -1,0 +1,110 @@
+{
+ "name": "Tool List",
+ "slug": "tool-list",
+ "kind": "built-in",
+ "formats": [
+  "short"
+ ],
+ "summary": "A rundown reel that states the exact count and topic of a list in line one, then runs through each item in identical rhythm: name it, give it one sentence of benefit, move on. The count is almost always stated before a single item is named, and the items make up most of the runtime.",
+ "best_for": "Any set of tools, plugins, skills, resources, or creators you want to stack into one scroll-stopping list on an AI or content topic.",
+ "pace": {
+  "typical_length": "short: 150-280 words / 44-85s (a couple of longer creator-roundup videos run past 120s)",
+  "sentence_style": "Same ordinal rhythm every item ('the first is', 'the second is', 'and finally'); one or two sentences per item, never more; plain nouns for benefits (money, time, bugs caught) instead of vague praise; a short personal aside or warning before the list starts; closes the same way almost every time."
+ },
+ "hooks": [
+  {
+   "pattern": "State the count and topic immediately",
+   "how": "Line 1 commits to an exact number and a topic before naming a single item, so the viewer knows the shape of the whole video up front."
+  },
+  {
+   "pattern": "Warning before the list",
+   "how": "Opens with a flat warning that doing the thing without this list is a mistake, which frames the list as a fix, not just information."
+  },
+  {
+   "pattern": "Reveal scale, then narrow it",
+   "how": "States a huge total number first, then immediately shrinks it down to the few that actually matter, which makes the short list feel like a filter, not a guess."
+  },
+  {
+   "pattern": "Personal authority intro",
+   "how": "Frames the list as the creator's own picks, walking the viewer through their personal shortlist rather than a generic roundup."
+  },
+  {
+   "pattern": "Resource or inspiration framing",
+   "how": "Names a small set of places or resources as the real difference between a bad and a great result, before listing them."
+  }
+ ],
+ "structure": {
+  "short": [
+   {
+    "beat": "Count and topic hook",
+    "share": "0-10%",
+    "what": "State the exact number of items and the topic, often with a warning or scale reveal, before naming any item."
+   },
+   {
+    "beat": "Why it matters",
+    "share": "10-15%",
+    "what": "One line on who needs this list or what's at stake if they skip it."
+   },
+   {
+    "beat": "Numbered items",
+    "share": "55-80%",
+    "what": "Each item named, then one or two sentences of benefit, in the same ordinal rhythm ('the first is', 'the second is')."
+   },
+   {
+    "beat": "Keyword close",
+    "share": "5-15%",
+    "what": "Comment a single keyword tied to the list to get the full list or links sent directly."
+   }
+  ]
+ },
+ "signature_moves": [
+  "Same ordinal phrasing for every item: first, second, third, and finally.",
+  "Each item is named before it's explained, so the name alone is memorable on a rewatch.",
+  "One sentence of benefit per item; resists explaining installation steps unless that's the whole video.",
+  "Sometimes teases more items than shown ('there are 10 more I couldn't fit') to tease a longer list without listing it.",
+  "Points back at the list as a whole in the close, not at one favorite item."
+ ],
+ "framing": [
+  "Say the exact count and the topic before naming a single item.",
+  "Give every item the same shape: name it, then what it does, then why it helps, in one or two sentences.",
+  "Pick items that are genuinely different from each other, not five versions of the same idea.",
+  "Keep each item short enough that a viewer could repeat the name a minute later.",
+  "Close by pointing at the whole list, not just the last item."
+ ],
+ "cta": [
+  "Comment a single keyword tied to the list topic to get the full list or links sent directly.",
+  "Or promise a longer version with more items than fit in the video."
+ ],
+ "questions": {
+  "short": [
+   {
+    "beat": "audience",
+    "ask": "Who is this list for, and what are they trying to build or fix?"
+   },
+   {
+    "beat": "count",
+    "ask": "How many things are on the list, and what's the one topic that ties them together?"
+   },
+   {
+    "beat": "items",
+    "ask": "What are the items, in the order you'd actually recommend them?"
+   },
+   {
+    "beat": "benefit",
+    "ask": "For each one, what's the single sentence reason it matters or what it saves?"
+   },
+   {
+    "beat": "proof",
+    "ask": "Have you used these yourself? Any result, number, or story that backs the list up?"
+   },
+   {
+    "beat": "order",
+    "ask": "Which one would you put last because it's the most important?"
+   },
+   {
+    "beat": "close",
+    "ask": "What keyword do you want people to comment, and what do you send them back?"
+   }
+  ]
+ }
+}

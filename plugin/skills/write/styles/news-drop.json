@@ -1,0 +1,112 @@
+{
+ "name": "News Drop",
+ "slug": "news-drop",
+ "kind": "built-in",
+ "formats": [
+  "short"
+ ],
+ "summary": "A fast reel that opens on a tool, model, or platform change that just happened, states what it means for the viewer in money or time, then explains the mechanism in plain declarative steps with one concrete number dropped in for proof. It closes on a single keyword comment to get the link.",
+ "best_for": "A new AI tool, model release, platform change, leak, or policy update you want to turn into a reel before it goes stale.",
+ "pace": {
+  "typical_length": "short: 90-220 words / 28-70s (a few run to 90-95s when there's a short demo)",
+  "sentence_style": "Flat, declarative claims stacked back to back with no hedging words; present tense ('gives', 'lets', 'switches'); one concrete number (stars, percent, tokens, dollars) dropped mid-explanation to prove the claim is real; light personal aside allowed ('I don't care', 'I'm the biggest fan') to break up the list of facts; closes on near-identical CTA phrasing every time."
+ },
+ "hooks": [
+  {
+   "pattern": "Tool just did something big to an industry",
+   "how": "Line 1 states a tool just replaced or killed a category of work, flat and without hedging, then immediately undercuts any pushback with a short personal aside."
+  },
+  {
+   "pattern": "You can now do X completely free",
+   "how": "States the new capability as already available and already free before naming the tool, so the payoff lands before the explanation."
+  },
+  {
+   "pattern": "Name the tool, then the proof number",
+   "how": "Names the tool in one short sentence, then immediately backs it with a star count or usage number so the claim feels researched, not hyped."
+  },
+  {
+   "pattern": "Leak or warning framing",
+   "how": "Opens on a model or platform name plus a leak or warning verb, which makes the news feel urgent and slightly forbidden."
+  },
+  {
+   "pattern": "Controversy or backlash hook",
+   "how": "States that people are reacting badly to a change, then promises to explain what it actually means, which pulls in both sides of the debate."
+  }
+ ],
+ "structure": {
+  "short": [
+   {
+    "beat": "Event hook",
+    "share": "0-10%",
+    "what": "State the tool, model, or platform change that just happened, flat and without hedging."
+   },
+   {
+    "beat": "Stakes",
+    "share": "10-20%",
+    "what": "One line on what it means for the viewer in money, time, or risk, before any explanation of how it works."
+   },
+   {
+    "beat": "Mechanism",
+    "share": "20-75%",
+    "what": "Plain declarative steps or facts explaining how the thing works, in the order the viewer would use it."
+   },
+   {
+    "beat": "Proof number",
+    "share": "inside the mechanism",
+    "what": "One concrete number (stars, percent, tokens, dollars, time saved) dropped in to anchor credibility."
+   },
+   {
+    "beat": "Keyword close",
+    "share": "last 5-10%",
+    "what": "Comment a single keyword tied to the story to get the link sent directly."
+   }
+  ]
+ },
+ "signature_moves": [
+  "States the claim as settled fact even when it's one case or one tool.",
+  "Drops exactly one concrete number (stars, percent, tokens, dollars) to make the claim feel researched.",
+  "Pivots from headline to instructions with 'here's how' or 'here are the steps' rather than a new sentence structure.",
+  "One short personal aside mid-video to sound human between facts.",
+  "Closes on near-identical CTA phrasing across almost every video."
+ ],
+ "framing": [
+  "Open with the event or tool doing something big, not with your own opinion about it.",
+  "State the cost in money or time before explaining how the thing works.",
+  "Explain the mechanism in short, plain, ordered steps, naming tools as you go.",
+  "Drop in exactly one number to anchor credibility; more than one starts to feel like a spec sheet.",
+  "Keep sentences short and declarative; cut any word that hedges the claim.",
+  "Close with one keyword comment CTA, same phrasing every time."
+ ],
+ "cta": [
+  "Comment a single keyword tied to the story and get the link sent or DM'd directly.",
+  "Or end on the payoff with no ask when the news itself is the whole point."
+ ],
+ "questions": {
+  "short": [
+   {
+    "beat": "audience",
+    "ask": "Who is this video for, and what are they trying to do or avoid right now?"
+   },
+   {
+    "beat": "event",
+    "ask": "What tool, feature, model, or policy change just happened that they need to know about?"
+   },
+   {
+    "beat": "stakes",
+    "ask": "What does it cost them in money, time, or risk if they don't know this yet?"
+   },
+   {
+    "beat": "proof",
+    "ask": "What's the one number that makes this real? Stars, percent, tokens, dollars, time saved."
+   },
+   {
+    "beat": "mechanism",
+    "ask": "Walk me through how it actually works, in the plain order you'd use it."
+   },
+   {
+    "beat": "close",
+    "ask": "What keyword do you want people to comment, and what do you send them back?"
+   }
+  ]
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "name": "Skill Coaching",
+ "slug": "skill-coaching",
+ "kind": "built-in",
+ "formats": [
+  "long"
+ ],
+ "summary": "A direct-to-camera coach breaks one practical skill into a named framework and drills it live, with a stand-in acting out the wrong way and the right way of each step. Every example in this card comes from a single creator, askvinh, so these are one person's house patterns rather than a cross-creator consensus.",
+ "best_for": "Use this for practical, learnable-skill content where you is coaching the viewer through a specific technique step by step, not reflecting on a life lesson or fixing someone else's business live.",
+ "pace": {
+  "typical_length": "7-20 min long-form, most videos land 10-14 min; transcript roughly 1,400-3,900 words",
+  "sentence_style": "Alternates short declarative punches with long run-on explanatory sentences chained by 'and'/'because'/'so'; heavy constant second-person coaching address; jargon is always a small, named, newly-coined term defined the instant it's introduced."
+ },
+ "hooks": [
+  {
+   "pattern": "Direct promise of what you'll learn",
+   "how": "States in the first line exactly what skill the viewer will walk away able to do."
+  },
+  {
+   "pattern": "Cold open on someone else's voice",
+   "how": "Opens on a student or client describing their own struggle before the coach is introduced, so the problem is heard in a real voice first."
+  },
+  {
+   "pattern": "Credential flex inside the first minute",
+   "how": "States a scale number (people helped, years coaching) early, as quiet proof before any teaching starts."
+  },
+  {
+   "pattern": "Visual relatable scenario staging",
+   "how": "Asks the viewer to picture themselves in a specific, slightly embarrassing social scene before naming the skill that fixes it."
+  },
+  {
+   "pattern": "Naming the skill as a proper noun",
+   "how": "Gives the skill itself a specific, memorable label right away, turning a vague ability into something nameable and learnable."
+  },
+  {
+   "pattern": "Self-aware aside before the credibility stat",
+   "how": "Drops a small, humorous, in-the-moment aside right before stating a credibility number, so the proof doesn't feel like bragging."
+  }
+ ],
+ "structure": {
+  "long": [
+   {
+    "beat": "Hook + promise + credibility",
+    "share": "0-10%",
+    "what": "A pain scenario or a student's own voice opens the video, then the coach states the exact promise and drops one credibility line."
+   },
+   {
+    "beat": "Problem/mistake framing",
+    "share": "10-20%",
+    "what": "Names the one common mistake almost everyone makes, often illustrated with a short metaphor or mini scene."
+   },
+   {
+    "beat": "Framework teaching, part 1",
+    "share": "20-50%",
+    "what": "Introduces a named framework (an acronym or a numbered list of steps) one unit at a time. Each new unit is flagged explicitly ('The next one is...', 'Step two...'). A live roleplay demo with a named stand-in acting out the wrong way then the right way follows right after each unit."
+   },
+   {
+    "beat": "Mid-video re-hook + CTA",
+    "share": "50-65%",
+    "what": "Pauses to plug a free, deeper training, framed as a continuation of the lesson rather than a hard break, then returns to teaching with a verbal bridge ('Okay, back to the video')."
+   },
+   {
+    "beat": "Framework teaching, part 2",
+    "share": "65-85%",
+    "what": "Repeats the framework on a new, often more emotionally charged example or scenario, deepening rather than just adding steps."
+   },
+   {
+    "beat": "Close",
+    "share": "85-100%",
+    "what": "Recaps the single biggest takeaway, assigns one small specific homework action to try, restates the free-training CTA once more, and signs off with a consistent sign-off line."
+   }
+  ]
+ },
+ "signature_moves": [
+  "Names a proprietary framework or acronym for the skill instead of describing it generically",
+  "Runs a live roleplay with a stand-in playing both the wrong way and the right way",
+  "Uses a before/after or stern-vs-relaxed contrast to prove the point physically, not just verbally",
+  "Tells a self-deprecating origin story as credibility proof, not just humility",
+  "Defines a coined term the instant it's introduced, never leaving jargon unexplained",
+  "Gives one specific, single-action homework assignment right before the close",
+  "Weaves the mid-lesson pitch for a free resource into the teaching flow rather than breaking from it",
+  "Uses rhetorical self-questioning ('Okay, what next?') to simulate a back-and-forth with the viewer"
+ ],
+ "framing": [
+  "Give the skill a name, a label turns a vague ability into something teachable and memorable.",
+  "Break every skill into small, flagged units ('Step two...', 'The next one is...') instead of one long explanation.",
+  "Show the wrong way before the right way, in the same demo, so the contrast does the teaching.",
+  "Define any coined term the moment it appears, never assume the viewer already knows your vocabulary.",
+  "Use a real, specific scenario (a name, a setting) for every demo instead of a generic example.",
+  "Keep the free-resource plug woven into the lesson's voice, not a separate sales break.",
+  "Close on exactly one homework action, specific enough to do today, not a general encouragement."
+ ],
+ "cta": [
+  "Free, deeper training or masterclass link in the description",
+  "One specific homework challenge to try before the next video",
+  "Standard sign-off line pointing to the next video",
+  "Occasional secondary product plug folded into the teaching rather than tacked on at the end"
+ ],
+ "questions": {
+  "long": [
+   {
+    "beat": "Audience",
+    "ask": "Who is this coaching for, and what specific moment are they struggling with right now?"
+   },
+   {
+    "beat": "Promise",
+    "ask": "What exact skill will the viewer be able to do by the end of this video?"
+   },
+   {
+    "beat": "Credibility",
+    "ask": "What real number or experience proves you've earned the right to coach this?"
+   },
+   {
+    "beat": "Mistake",
+    "ask": "What's the one mistake almost everyone makes with this skill, before they learn better?"
+   },
+   {
+    "beat": "Framework naming",
+    "ask": "Can you break this skill into a short list of named steps, and what should each step be called?"
+   },
+   {
+    "beat": "Step 1 demo",
+    "ask": "What's a real example of the wrong way and the right way to do the first step?"
+   },
+   {
+    "beat": "Mid-video offer",
+    "ask": "Is there a resource, training, or next lesson worth mentioning halfway through?"
+   },
+   {
+    "beat": "Remaining steps",
+    "ask": "For each remaining step, what's a real example of it done wrong and done right?"
+   },
+   {
+    "beat": "Jargon check",
+    "ask": "Are there any terms you're using that need a plain, one-line definition the first time they appear?"
+   },
+   {
+    "beat": "Homework",
+    "ask": "What's the one small, specific thing you want the viewer to try today?"
+   },
+   {
+    "beat": "Close",
+    "ask": "What's the one sentence you want the viewer to remember, and what should they do next?"
+   }
+  ]
+ }
+}

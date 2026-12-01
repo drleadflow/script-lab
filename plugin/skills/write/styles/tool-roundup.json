@@ -1,0 +1,147 @@
+{
+ "name": "Tool Roundup",
+ "slug": "tool-roundup",
+ "kind": "built-in",
+ "formats": [
+  "long"
+ ],
+ "summary": "Tool Roundup opens with a bold claim about the state of a category, then counts down through a set of tools or repos one at a time, proving each with a live demo or screen recording and naming exactly how to get it. A sponsor or personal tool is usually folded in as one of the numbered items itself, and the video closes by saving the most impressive pick for last and pointing to a link for the full list.",
+ "best_for": "Use this style for a video that ranks or surveys a changing set of tools, models, repos, or apps, where the audience wants fast proof of what each one actually does, not just a list of names.",
+ "pace": {
+  "typical_length": "15 to 22 minutes long form, 3,600 to 4,700 words transcript, built around 5 to 12 numbered items",
+  "sentence_style": "Fast, present-tense narration over a live screen; short claim then immediate 'let's show it' transition; frequent direct address ('guys', 'you'); numbers and prices stated plainly."
+ },
+ "hooks": [
+  {
+   "pattern": "Confident overclaim opener",
+   "how": "Opens with a flat statement about who has the right answer in this category, setting up the video as the tiebreaker."
+  },
+  {
+   "pattern": "Category-authority claim",
+   "how": "Names the single best place to find what's new in the category before listing anything, framing the source as more important than any one pick."
+  },
+  {
+   "pattern": "Biggest-drop-ever framing",
+   "how": "Frames the current batch of releases as unusually large or important compared to normal, creating urgency to see the list now."
+  },
+  {
+   "pattern": "Landscape-shift refresh hook",
+   "how": "Names the whole category as having changed since the last time it was covered, justifying a fresh countdown instead of a one-off list."
+  }
+ ],
+ "structure": {
+  "long": [
+   {
+    "beat": "Overclaim hook",
+    "share": "0-3%",
+    "what": "States a bold claim about the category (who's right, what's biggest, what's changed) before listing anything."
+   },
+   {
+    "beat": "Short credibility line",
+    "share": "3-6%",
+    "what": "One or two lines on why this person's list can be trusted, usually tied to hours tested or a past build, kept brief."
+   },
+   {
+    "beat": "What's being ranked and why",
+    "share": "6-10%",
+    "what": "Names the criteria or category frame (best tools right now, top repos this month, every model explained) so each item that follows has context."
+   },
+   {
+    "beat": "Item-by-item countdown, part 1",
+    "share": "10-45%",
+    "what": "Introduces each tool or repo by name and ordinal position, states what it does in one line, then proves it with a live demo or screen recording."
+   },
+   {
+    "beat": "Sponsor or personal-tool item",
+    "share": "45-55%",
+    "what": "Folds a sponsor plug or the creator's own tool into the countdown as its own numbered item, with the same one-line-plus-demo treatment as any other pick."
+   },
+   {
+    "beat": "Item-by-item countdown, part 2",
+    "share": "55-90%",
+    "what": "Continues the remaining items, usually building toward the most surprising, powerful, or useful pick saved for last."
+   },
+   {
+    "beat": "Mindset or takeaway beat",
+    "share": "90-95%",
+    "what": "Steps back from the list to name the one real lesson (it's not the tools, it's how you use them; understand the category to get ahead)."
+   },
+   {
+    "beat": "CTA + close",
+    "share": "95-100%",
+    "what": "Points to a link for the full list or a free resource, and tees up what the next video will cover."
+   }
+  ]
+ },
+ "signature_moves": [
+  "Opens with a bold claim about the category before naming a single tool",
+  "States what's being ranked and by what criteria before the countdown starts",
+  "Proves every single item with a live demo or screen recording instead of just describing it",
+  "States exactly how to get each item (the link, the exact command, the exact click) right after showing it",
+  "Folds a sponsor or a personal tool into the list as its own numbered item rather than a separate ad break",
+  "Notes a hard number for credibility on a pick (stars on GitHub, days since launch, million views) as quick social proof",
+  "Saves the most impressive or surprising item for last",
+  "Steps back near the end to name one takeaway bigger than the list itself"
+ ],
+ "framing": [
+  "Open with a bold claim about the category, not a list of names, so the countdown has a reason to exist.",
+  "Name the ranking criteria once, up front, so every item that follows has the same frame.",
+  "Prove every item live. A claim without a demo doesn't count in this style.",
+  "State the exact way to get each pick (link, click, command) right after showing it works.",
+  "Treat a sponsor or your own tool as just another numbered item, not a separate interruption.",
+  "Use one hard number per item (stars, views, price, days since launch) instead of vague hype words.",
+  "Save the single best or most surprising pick for the end of the list.",
+  "End on one takeaway about how to use these tools, not just a recap of the names."
+ ],
+ "cta": [
+  "Full list of links in the description",
+  "Follow or subscribe for the next roundup when the category shifts again",
+  "Comment a keyword or question for a specific pick",
+  "Try the free tier of the sponsor or personal tool mentioned mid-roll",
+  "Watch the named next video for the deeper how-to on using these together"
+ ],
+ "questions": {
+  "long": [
+   {
+    "beat": "Audience",
+    "ask": "Who is this roundup for, and what are they trying to decide or keep up with?"
+   },
+   {
+    "beat": "Overclaim hook",
+    "ask": "What's the one bold claim about this category you want to open with?"
+   },
+   {
+    "beat": "Credibility",
+    "ask": "What real experience or testing time backs up your picks here?"
+   },
+   {
+    "beat": "Ranking frame",
+    "ask": "What exactly are you ranking, and what's the criteria (best overall, newest, cheapest, most useful)?"
+   },
+   {
+    "beat": "Item list",
+    "ask": "What are the tools or picks, in the order you want to cover them?"
+   },
+   {
+    "beat": "Proof per item",
+    "ask": "For each pick, what's the one thing you can show live to prove it works?"
+   },
+   {
+    "beat": "Mid-roll plug",
+    "ask": "Do you have a sponsor or your own tool to fold in as one of the numbered items?"
+   },
+   {
+    "beat": "Best for last",
+    "ask": "Which pick is the most surprising or impressive, so it can close the list?"
+   },
+   {
+    "beat": "Takeaway",
+    "ask": "What's the one lesson bigger than the list itself that you want viewers to leave with?"
+   },
+   {
+    "beat": "CTA",
+    "ask": "Where should the full list of links live, and what's the next video to tease?"
+   }
+  ]
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "name": "Full Course",
+ "slug": "full-course",
+ "kind": "built-in",
+ "formats": [
+  "long"
+ ],
+ "summary": "Full Course opens with an explicit promise and a numbered outline of everything the video will cover, stacks the creator's own numbers or years of experience as proof before teaching starts, then works through each labeled section with a live demo or worked example before closing on a recap and a free resource or program link. It fits any topic big enough to split into named modules or steps, from a coding build to a personal brand audit.",
+ "best_for": "Use this style for a single long video that teaches a full system end to end (a skill, a framework, a software build) where the audience wants to sit down once and come away able to do the whole thing themselves.",
+ "pace": {
+  "typical_length": "37 to 363 minutes long form; roughly 8,500 to 82,000 words transcript, scaling with how many modules are promised up front",
+  "sentence_style": "Plain declarative sentences stacked in short runs; frequent 'first... then... finally' section markers; direct address to 'you guys' or 'you'; technical terms introduced then immediately restated in one plain sentence."
+ },
+ "hooks": [
+  {
+   "pattern": "No-fluff build promise",
+   "how": "States plainly what will be built or taught by the end, stripped of hype words, so the promise reads as a checklist item rather than a tease."
+  },
+  {
+   "pattern": "Outcome-first time-commitment hook",
+   "how": "Names the exact outcome the viewer will walk away with before naming how long the video runs, so the length reads as worth it rather than a warning."
+  },
+  {
+   "pattern": "Direct capability promise",
+   "how": "Tells the viewer the specific new capability they will have by the end, named in plain terms rather than abstract benefits."
+  },
+  {
+   "pattern": "Myth-correction opener",
+   "how": "Opens by naming a common misconception about the topic, then promises to replace it with the real definition over the course of the video."
+  }
+ ],
+ "structure": {
+  "long": [
+   {
+    "beat": "Hook + promise",
+    "share": "0-3%",
+    "what": "States the exact outcome or build the viewer will have by the end, in plain terms, before any backstory."
+   },
+   {
+    "beat": "Credibility stack",
+    "share": "3-6%",
+    "what": "Gives a real number (years of experience, revenue, a past build) that earns the right to teach this, kept short."
+   },
+   {
+    "beat": "Full outline preview",
+    "share": "6-10%",
+    "what": "Names every section or step the course will cover, in order, often as a numbered list, so the viewer can see the whole shape before committing."
+   },
+   {
+    "beat": "How to take the course",
+    "share": "10-12%",
+    "what": "Optional short note on pacing or how to follow along (skip around or not, companion doc, join a community for the code or workbook)."
+   },
+   {
+    "beat": "Section 1 teaching",
+    "share": "12-45%",
+    "what": "Works through the first group of steps or concepts, naming each one plainly, with a live demo, worked example, or story proving it works."
+   },
+   {
+    "beat": "Mid-course resource plug",
+    "share": "45-52%",
+    "what": "Pauses to offer a free workbook, community, or sponsor tool tied directly to the section just taught, then returns to teaching."
+   },
+   {
+    "beat": "Section 2 teaching",
+    "share": "52-85%",
+    "what": "Finishes the remaining steps or concepts, usually building toward the most advanced or highest-leverage one, again with live proof for each."
+   },
+   {
+    "beat": "Recap",
+    "share": "85-92%",
+    "what": "Restates what was covered, often naming each step or concept by its label in a fast rundown."
+   },
+   {
+    "beat": "CTA + close",
+    "share": "92-100%",
+    "what": "Points to a link, paid program, or partnership application, thanks the viewer, and names what to watch or do next."
+   }
+  ]
+ },
+ "signature_moves": [
+  "Previews the full numbered outline before teaching anything, so the viewer can see the shape of the whole course up front",
+  "Opens with a real personal number (years, revenue, a past result) as quiet proof instead of a loud claim",
+  "Names each step or concept plainly, then immediately restates it in one simple sentence before moving on",
+  "Proves each teaching beat with a live demo, screen recording, or worked example rather than just asserting it",
+  "Drops a free resource (workbook, template, community link) at the natural midpoint rather than only at the end",
+  "Uses one small personal or outside story to make an abstract concept concrete before moving to the next one",
+  "Closes with a named-by-label recap so the whole course compresses into one fast list",
+  "Ends on a specific next action (a link, an application, a named next video) instead of a vague sign-off"
+ ],
+ "framing": [
+  "State the exact outcome before any setup. Viewers decide whether to stay in the first 10 seconds.",
+  "Preview the whole course as a numbered list before teaching the first item, so the shape is clear up front.",
+  "Use one real number (years, revenue, a result) instead of a vague claim to earn the right to teach.",
+  "Name every technical term, then restate it in one plain sentence a beginner could repeat back.",
+  "Prove each step with something visible (a demo, a screen recording, a before and after) instead of just asserting it.",
+  "Keep sentences short and direct. Address the viewer plainly as you or you guys, not in the third person.",
+  "Place one free resource or offer at the natural midpoint of the course, then return cleanly to teaching.",
+  "Recap by naming each step or section label in order, so the course compresses into one list at the end."
+ ],
+ "cta": [
+  "Join a free community for the code, workbook, or companion doc",
+  "Download a named free resource or workbook via a link in the description",
+  "Apply for a paid program or one-on-one partnership, often framed as limited",
+  "Subscribe and watch a specific named follow-up video",
+  "Leave a comment with what to cover next"
+ ],
+ "questions": {
+  "long": [
+   {
+    "beat": "Audience",
+    "ask": "Who is this course for, and what do they currently not know how to do?"
+   },
+   {
+    "beat": "Outcome promise",
+    "ask": "What exact thing will they be able to do or have built by the end?"
+   },
+   {
+    "beat": "Credibility",
+    "ask": "What real number proves you have earned the right to teach this?"
+   },
+   {
+    "beat": "Outline",
+    "ask": "What are the named steps or sections, in the order you would teach them?"
+   },
+   {
+    "beat": "Section 1 proof",
+    "ask": "For the first few steps, what demo, example, or story proves each one actually works?"
+   },
+   {
+    "beat": "Mid-course resource",
+    "ask": "Do you have a free resource, template, or tool to offer at the midpoint, and what does it help with?"
+   },
+   {
+    "beat": "Section 2 proof",
+    "ask": "For the remaining steps, what demo, example, or story proves each one, and which step is the hardest or most advanced?"
+   },
+   {
+    "beat": "Recap",
+    "ask": "If you had to name every step in one fast list, what would each be called?"
+   },
+   {
+    "beat": "CTA",
+    "ask": "What's the one link, program, or next video you want people to go to after this?"
+   }
+  ]
+ }
+}

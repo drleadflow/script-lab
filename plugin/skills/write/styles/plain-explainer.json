@@ -1,0 +1,152 @@
+{
+ "name": "Plain Explainer",
+ "slug": "plain-explainer",
+ "kind": "built-in",
+ "formats": [
+  "long"
+ ],
+ "summary": "Plain Explainer breaks a technical or confusing subject into a small number of labeled pieces, explains each with one plain analogy instead of jargon, then proves the explanation with a live build, demo, or real example. It closes with a short recap and a plain, low-pressure CTA rather than a hard sell.",
+ "best_for": "Use this style for a topic that sounds complicated or is widely misunderstood (a technical mechanism, an industry's hidden economics, a confusing process) where the goal is to make a stranger actually understand it, not just list facts about it.",
+ "pace": {
+  "typical_length": "19 to 28 minutes long form for the single-host explainers, up to 80 minutes for a podcast-style two-person variant; 4,400 to 16,000 words transcript",
+  "sentence_style": "Short plain sentences building on each other with 'now' as a frequent transition; one analogy stated right after a technical term is introduced; numbers and prices spoken out loud rather than shown only on screen; direct address to the viewer throughout."
+ },
+ "hooks": [
+  {
+   "pattern": "Nobody-explains-it opener",
+   "how": "States that everyone is talking about the topic but almost nobody actually explains it in plain terms, positioning the video as the first real explanation."
+  },
+  {
+   "pattern": "Confused-expert opener",
+   "how": "Points out that even people who talk about the topic constantly cannot clearly explain it, creating a gap the video promises to close."
+  },
+  {
+   "pattern": "Hidden-mechanism reveal",
+   "how": "Claims the real mechanism behind a familiar thing is deliberately kept quiet, framing the explainer as exposing something, not just teaching it."
+  },
+  {
+   "pattern": "Direct-address problem naming (two-host variant)",
+   "how": "In a podcast-style variant, opens by naming the exact situation the viewer is in right now, speaking straight to them before introducing any framework."
+  }
+ ],
+ "structure": {
+  "long": [
+   {
+    "beat": "Nobody-explains-it hook",
+    "share": "0-4%",
+    "what": "Names the topic as widely discussed but rarely explained plainly, then promises a real plain-English explanation."
+   },
+   {
+    "beat": "One-sentence plain definition",
+    "share": "4-8%",
+    "what": "Gives the entire concept in one honest, jargon-free sentence before breaking it into any parts."
+   },
+   {
+    "beat": "Short credibility or sponsor line",
+    "share": "8-12%",
+    "what": "A brief real-world tie, a sponsor mention, or a personal result that earns trust, kept short so it doesn't slow the explanation."
+   },
+   {
+    "beat": "Named pieces preview",
+    "share": "12-15%",
+    "what": "Names the small number of pieces or layers the topic breaks into, so the viewer sees the shape before the detail."
+   },
+   {
+    "beat": "Piece-by-piece explanation, part 1",
+    "share": "15-50%",
+    "what": "Explains each piece in turn: names it, gives one plain analogy, then restates in simple terms what it actually means for the viewer."
+   },
+   {
+    "beat": "Mid-video real example or sponsor tie-in",
+    "share": "50-58%",
+    "what": "Pauses on a real example, demo, or sponsor tool that makes one of the pieces concrete, then returns to explaining."
+   },
+   {
+    "beat": "Piece-by-piece explanation, part 2",
+    "share": "58-88%",
+    "what": "Finishes the remaining pieces, usually ending on the one that matters most for a real decision (which tool to use, which model to pick, which deal to avoid)."
+   },
+   {
+    "beat": "Practical recap",
+    "share": "88-95%",
+    "what": "Restates the pieces briefly and turns them into a plain recommendation (use this when, avoid this when)."
+   },
+   {
+    "beat": "Plain CTA + close",
+    "share": "95-100%",
+    "what": "A low-pressure close: like and subscribe, or a free community link, without a hard sales push."
+   }
+  ]
+ },
+ "signature_moves": [
+  "Opens by naming the topic as commonly discussed but rarely explained, before giving any specifics",
+  "Gives the whole concept away in one honest, plain-English sentence before breaking it into parts",
+  "Names a small, countable number of pieces or layers so the structure is visible at a glance",
+  "Pairs every technical term with one everyday analogy (a photo for compression, a USB for a shared protocol, a receipt for pricing)",
+  "Restates a technical term in one plain sentence immediately after naming it",
+  "Uses a real number, price, or demo to make an abstract piece concrete instead of staying theoretical",
+  "Ends each piece with a practical takeaway (use this when, this matters because) rather than leaving it as pure theory",
+  "Closes low-pressure: a plain like-and-subscribe or a free community link, not a hard sell"
+ ],
+ "framing": [
+  "Name the topic as widely discussed but rarely explained plainly before saying anything specific about it.",
+  "Give the whole idea away in one honest sentence before breaking it into pieces. Don't make the viewer wait for the definition.",
+  "Break the topic into a small, nameable number of pieces so the shape is visible at a glance.",
+  "Pair every technical term with one everyday analogy. If a non-expert can't picture it, simplify the analogy further.",
+  "Restate each technical term in one plain sentence right after naming it, before moving to the next piece.",
+  "Make each piece concrete with a real number, price, or demo instead of staying abstract.",
+  "End each piece with what it means in practice, not just what it is in theory.",
+  "Close low-pressure. This style earns trust by explaining well, not by pushing hard at the end."
+ ],
+ "cta": [
+  "Like and subscribe for more plain explainers",
+  "Watch a named follow-up video for the next layer of detail",
+  "Join a free community for ongoing updates on the topic",
+  "Leave a comment with a question or a personal result",
+  "Try the sponsor's free tier mentioned mid-video"
+ ],
+ "questions": {
+  "long": [
+   {
+    "beat": "Audience",
+    "ask": "Who is this explainer for, and what do they currently get wrong or confused about this topic?"
+   },
+   {
+    "beat": "Nobody-explains-it hook",
+    "ask": "What's commonly talked about here that almost nobody actually explains plainly?"
+   },
+   {
+    "beat": "One-sentence definition",
+    "ask": "If you had one honest sentence to explain the whole thing, what would it say?"
+   },
+   {
+    "beat": "Named pieces",
+    "ask": "What are the small number of pieces or layers this topic breaks into?"
+   },
+   {
+    "beat": "Analogies",
+    "ask": "For each piece, what's the one everyday comparison that makes it click?"
+   },
+   {
+    "beat": "Concrete proof",
+    "ask": "What real number, price, or demo can make each piece concrete instead of abstract?"
+   },
+   {
+    "beat": "Mid-video tie-in",
+    "ask": "Is there a real example, personal result, or sponsor tool that fits naturally at the midpoint?"
+   },
+   {
+    "beat": "Practical takeaway",
+    "ask": "For each piece, what should someone actually do differently once they understand it?"
+   },
+   {
+    "beat": "Recap",
+    "ask": "If you named each piece again in one fast list, what would you call them?"
+   },
+   {
+    "beat": "CTA",
+    "ask": "What's the one low-pressure next step you want viewers to take?"
+   }
+  ]
+ }
+}

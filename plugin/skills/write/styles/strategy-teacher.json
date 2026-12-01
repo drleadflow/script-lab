@@ -1,0 +1,121 @@
+{
+ "name": "Strategy Teacher",
+ "slug": "strategy-teacher",
+ "kind": "built-in",
+ "formats": [
+  "short"
+ ],
+ "summary": "A teaching reel built on a direct teaching claim or a contrarian reframe up front, a short credibility stat, then a named, numbered framework taught one item at a time. It closes by tying the framework back to the result it produces and asking the viewer to follow or comment for more.",
+ "best_for": "Teaching a system, framework, or set of numbered rules in content, marketing, or growth, where the proof is your own track record or data rather than a single demo.",
+ "pace": {
+  "typical_length": "short: 150-350 words / 50-140 s (some multi-point breakdowns run longer, up to about 166 s)",
+  "sentence_style": "Direct and instructional, like a coach explaining a system; short numbered call-outs ('number one', 'number two'); a credibility stat dropped early (views, posts, years); a contrarian reframe ('it's not X, it's Y') used to set up the real lesson."
+ },
+ "hooks": [
+  {
+   "pattern": "Direct outcome claim",
+   "how": "States the exact result the viewer wants and promises the video will explain how to get it, split by context if relevant."
+  },
+  {
+   "pattern": "Blueprint promise",
+   "how": "Claims there is a real, repeatable system behind a trait or result people assume is just talent or luck."
+  },
+  {
+   "pattern": "Causality reframe",
+   "how": "Asks which of two things actually caused the other, then flips the assumed answer to set up the real lesson."
+  },
+  {
+   "pattern": "Counted promise",
+   "how": "Promises a specific number of ways or steps right in line 1, so the structure itself is the hook."
+  },
+  {
+   "pattern": "Flat contrarian correction",
+   "how": "States plainly that a common belief about a platform or tactic is wrong, before explaining what's actually true."
+  }
+ ],
+ "structure": {
+  "short": [
+   {
+    "beat": "Direct claim or contrarian hook",
+    "share": "0-10%",
+    "what": "States the outcome the viewer wants, or flips a popular belief about how to get it, in the first line."
+   },
+   {
+    "beat": "Credibility stat",
+    "share": "10-20%",
+    "what": "Drops one number that proves the teacher has done this at scale (views, posts, years, clients) before teaching anything."
+   },
+   {
+    "beat": "Framework named and counted",
+    "share": "20-25%",
+    "what": "Names the system and says how many parts it has, so the viewer knows the shape of what's coming."
+   },
+   {
+    "beat": "Numbered teaching",
+    "share": "25-85%",
+    "what": "Teaches each numbered part in turn, often with a short example or a before/after inside each one."
+   },
+   {
+    "beat": "Tie-back",
+    "share": "85-95%",
+    "what": "Connects the framework back to the result it produces in one line, sometimes restating the count."
+   },
+   {
+    "beat": "Follow or keyword close",
+    "share": "95-100%",
+    "what": "Asks the viewer to follow for more, or comment a keyword for the full version."
+   }
+  ]
+ },
+ "signature_moves": [
+  "Numbers everything, even when the list is short.",
+  "Opens with a stat about scale (views, posts, years) before teaching anything.",
+  "Uses a contrarian reframe, naming what people wrongly credit versus what actually caused the result.",
+  "Compares two platforms or two approaches side by side inside one teaching point.",
+  "States the mechanism in one plain line instead of a long explanation."
+ ],
+ "framing": [
+  "Say the outcome or the wrong belief in line 1, before the lesson.",
+  "Drop one proof number early, not a resume.",
+  "Count the framework out loud so the structure itself is part of the hook.",
+  "Teach one numbered point at a time, each with its own short example.",
+  "Reframe causality in one sentence when the lesson is a correction, not just new information.",
+  "Close short: a follow ask or a single keyword, nothing longer."
+ ],
+ "cta": [
+  "Follow for more of the same kind of advice.",
+  "Sometimes comment a keyword to get the full framework or resource."
+ ],
+ "questions": {
+  "short": [
+   {
+    "beat": "audience",
+    "ask": "Who needs this system, and what outcome are they trying to get right now?"
+   },
+   {
+    "beat": "belief",
+    "ask": "What do most people wrongly believe causes that outcome?"
+   },
+   {
+    "beat": "proof",
+    "ask": "What's your one proof number: views, posts, years, or clients, that earns you the right to teach this?"
+   },
+   {
+    "beat": "framework",
+    "ask": "What's the system? Name it and tell me how many parts it has."
+   },
+   {
+    "beat": "teaching",
+    "ask": "For each part, give me a short example or a before and after, the way you'd actually say it."
+   },
+   {
+    "beat": "tie-back",
+    "ask": "In one line, how does this framework actually produce the result?"
+   },
+   {
+    "beat": "close",
+    "ask": "Follow ask or keyword? What's the line you want to end on?"
+   }
+  ]
+ }
+}

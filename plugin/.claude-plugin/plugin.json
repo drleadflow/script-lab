@@ -1,0 +1,9 @@
+{
+  "name": "script-lab",
+  "version": "1.0.0",
+  "description": "Script Lab: Claude interviews you about a video, writes the script in your own voice (five scored hooks, the script by beat, a scorecard), learns from every line you change, and puts it on a teleprompter that follows your voice. Includes a voice bank for your real stories, 19 video styles, and a way to learn new styles from videos you like.",
+  "author": { "name": "Dr. Lead Flow" },
+  "homepage": "https://www.skool.com/aiceolab",
+  "license": "MIT",
+  "keywords": ["scripts", "teleprompter", "reels", "youtube", "content", "voice", "hooks", "video"]
+}

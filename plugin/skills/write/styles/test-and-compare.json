@@ -1,0 +1,158 @@
+{
+ "name": "Test & Compare",
+ "slug": "test-and-compare",
+ "kind": "built-in",
+ "formats": [
+  "long"
+ ],
+ "summary": "Test & Compare videos put two or more tools, models, or approaches through the same real task and report what actually happened, not a guess. The creator explains the mechanism first, runs the test on camera with real time and cost numbers, declares a winner per round, and closes with a situational recommendation instead of a flat verdict.",
+ "best_for": "Use this style for any topic where you can actually run two or more options side by side on a real task and show the real result, especially AI tools, models, hardware, or workflows people are trying to decide between.",
+ "pace": {
+  "typical_length": "long: roughly 2,100 to 8,800 words of transcript across the 9 examples, averaging around 4,800 words / 11 to 39 minutes, most clustering in the 16 to 27 minute range",
+  "sentence_style": "Conversational run-on sentences with constant self-correction (Now..., So..., Anyways...), frequent direct address to the viewer, numbers spoken out loud rather than written as stats, and short verdict sentences (I liked this one better, that one won) dropped between longer explanatory stretches."
+ },
+ "hooks": [
+  {
+   "pattern": "Direct test-declaration hook",
+   "how": "States in the first sentence exactly which two or more things are being tested or compared before any other context is given."
+  },
+  {
+   "pattern": "Promise-of-verdict hook",
+   "how": "Tells the viewer up front that they will know the answer or the right choice by the time the video ends, creating a reason to stay through the whole test."
+  },
+  {
+   "pattern": "Mental-model-before-test hook",
+   "how": "Opens by reframing how the two things are fundamentally different in category or purpose, using a plain analogy, before showing a single result."
+  },
+  {
+   "pattern": "Binary-choice question hook",
+   "how": "Frames the entire video as answering one which-one-should-you-pick question posed in the opening line."
+  },
+  {
+   "pattern": "Stakes-first cost contrast hook",
+   "how": "Opens with a stark, concrete price or scale gap between the two things being compared before explaining why that gap exists."
+  }
+ ],
+ "structure": {
+  "long": [
+   {
+    "beat": "Hook + what's being tested",
+    "share": "0-5%",
+    "what": "States the exact things being compared or tested and promises a verdict by the end."
+   },
+   {
+    "beat": "Mental model / why they're different",
+    "share": "5-15%",
+    "what": "Explains the underlying mechanism, category difference, or background context needed to understand the test, often with one plain analogy, before any result is shown."
+   },
+   {
+    "beat": "Test setup disclosure",
+    "share": "15-20%",
+    "what": "Shows or states the exact prompt, task, or use-case list that will be run identically across every option being tested."
+   },
+   {
+    "beat": "Sponsor break",
+    "share": "20-28%",
+    "what": "Pauses for a sponsor plug tied loosely to the topic, then returns cleanly to the test."
+   },
+   {
+    "beat": "Test round 1",
+    "share": "28-45%",
+    "what": "Runs the first comparison live, narrates what's happening as it happens, and calls out early surprises."
+   },
+   {
+    "beat": "Round 1 verdict + real numbers",
+    "share": "45-50%",
+    "what": "Declares which option did better on that specific round and states the real time and/or cost it took, not an estimate."
+   },
+   {
+    "beat": "Additional test rounds",
+    "share": "50-80%",
+    "what": "Repeats the run-then-verdict pattern across the remaining tools, use cases, or effort levels, each ending in a specific winner or a tie with a stated reason."
+   },
+   {
+    "beat": "Full tally / cost-time recap",
+    "share": "80-88%",
+    "what": "Adds up the wins, total cost, and total time across every round in one summary pass."
+   },
+   {
+    "beat": "Situational recommendation",
+    "share": "88-96%",
+    "what": "Gives a nuanced closing take, usually 'it depends on your use case' or 'use both,' rather than a single absolute winner."
+   },
+   {
+    "beat": "CTA + sign-off",
+    "share": "96-100%",
+    "what": "Asks for a like or comment, invites the audience to share their own results or disagreement, and signs off."
+   }
+  ]
+ },
+ "signature_moves": [
+  "Runs the exact same prompt or task across every option being compared so the test is apples-to-apples",
+  "Explains the underlying mechanism or category difference before showing any result, so the audience understands why a gap exists",
+  "States real elapsed time and real dollar cost for each run instead of a vague impression",
+  "Declares a specific winner for each individual round, not just one overall winner at the very end",
+  "Narrates reactions live while the test is actually running, including surprises and letdowns in the moment",
+  "Closes on a situational, it-depends recommendation tied to the viewer's own use case rather than a flat verdict",
+  "Uses a mid-video sponsor break that pauses the test and returns cleanly to it afterward",
+  "Offers a free resource, guide, or extended trial tied to the tool being tested"
+ ],
+ "framing": [
+  "Never claim a result before running it on camera; every number quoted is a number that was actually produced during the test.",
+  "Explain the mechanism or category difference first, in plain language, so the comparison makes sense before any result appears.",
+  "Show the identical prompt, task, or spec given to every option, so viewers can trust the comparison is fair.",
+  "Report real time and real cost for each round, spoken as specific numbers, not rounded impressions.",
+  "Give a verdict after each individual round, not only a single verdict at the end.",
+  "End on a situational recommendation that depends on the viewer's own use case instead of declaring one universal winner.",
+  "Let disappointment or surprise show in the narration in the moment it happens, rather than smoothing it over afterward.",
+  "Keep the tone conversational and self-correcting, like thinking out loud, instead of scripted or overly polished."
+ ],
+ "questions": {
+  "long": [
+   {
+    "beat": "Audience",
+    "ask": "Who is this video for, and what decision are they trying to make?"
+   },
+   {
+    "beat": "What's being tested",
+    "ask": "Exactly which tools, models, or approaches are you comparing, and why these specific ones?"
+   },
+   {
+    "beat": "Mechanism",
+    "ask": "What's the one plain-language explanation of why these things are fundamentally different, before any result?"
+   },
+   {
+    "beat": "Test setup",
+    "ask": "What's the exact task, prompt, or use case you'll run identically across every option?"
+   },
+   {
+    "beat": "What you actually tested",
+    "ask": "What did you literally do for each test, step by step?"
+   },
+   {
+    "beat": "Real results",
+    "ask": "What were the real results for each option? No assumptions. What actually happened, what did it actually cost, and how long did it actually take?"
+   },
+   {
+    "beat": "Per-round verdict",
+    "ask": "For each individual round, which option won and why, in plain terms?"
+   },
+   {
+    "beat": "Surprises",
+    "ask": "What result surprised you most, good or bad, and what did you say or feel in the moment?"
+   },
+   {
+    "beat": "Overall tally",
+    "ask": "Adding it all up, what's the real total cost and time difference across every round?"
+   },
+   {
+    "beat": "Recommendation",
+    "ask": "What's your honest, it-depends recommendation, and which kind of viewer should pick which option?"
+   },
+   {
+    "beat": "CTA",
+    "ask": "What do you want viewers to do or share in the comments, and is there a resource or link to point to?"
+   }
+  ]
+ }
+}

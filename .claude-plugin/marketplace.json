@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "drleadflow-script-lab",
+  "owner": { "name": "Dr. Lead Flow" },
+  "metadata": { "description": "Script Lab by Dr. Lead Flow: interview, scripts in your own voice, and a teleprompter for Claude Code" },
+  "plugins": [
+    {
+      "name": "script-lab",
+      "version": "1.0.0",
+      "source": "./plugin",
+      "description": "Claude interviews you, writes the video script in your own voice with five scored hooks and a scorecard, learns from every line you change, and opens it on a teleprompter that follows your voice."
+    }
+  ]
+}

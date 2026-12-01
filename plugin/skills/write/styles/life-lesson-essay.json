@@ -1,0 +1,152 @@
+{
+ "name": "Life Lesson Essay",
+ "slug": "life-lesson-essay",
+ "kind": "built-in",
+ "formats": [
+  "long"
+ ],
+ "summary": "A solo-to-camera personal essay where the creator turns their own lived history, a regret, or a hard-won belief into a numbered or chronological lesson for an ambitious viewer. It opens with a confession or a flat contrarian claim, then earns the lesson through real stakes and a mid-video vulnerability beat before closing on direct advice.",
+ "best_for": "Use this for reflective, belief-driven content where you own years of experience, a turning point, or a hard lesson is the entire value, not a tutorial, a story that resolves into advice.",
+ "pace": {
+  "typical_length": "9-68 min long-form, most videos land 17-31 min; transcript roughly 1,800-12,600 words depending on how many personal stories are stacked",
+  "sentence_style": "Spoken, run-on syntax with filler tags like 'right?' and 'I mean'; heavy constant second-person address; short punchy maxims mixed with long rambling explanatory sentences; plain conversational register, occasionally blunt or profane."
+ },
+ "hooks": [
+  {
+   "pattern": "Contrarian claim up front",
+   "how": "States a flat, confident claim that cuts against common wisdom before any setup, so disagreement itself pulls the viewer in."
+  },
+  {
+   "pattern": "Bold flat thesis statement",
+   "how": "Opens with the video's entire argument compressed into one short declarative sentence, no preamble."
+  },
+  {
+   "pattern": "Confession opener",
+   "how": "Admits something uncomfortable or embarrassing in the first line, trading credibility-by-authority for credibility-by-honesty."
+  },
+  {
+   "pattern": "Personal milestone as entry point",
+   "how": "Starts the video at a specific dated moment in the creator's own life, treating their biography as the first scene."
+  },
+  {
+   "pattern": "Audience pain-point naming",
+   "how": "Names exactly what the viewer is sick of seeing or feeling before offering anything, so the viewer feels seen first."
+  },
+  {
+   "pattern": "Crystallized aphorism as thesis",
+   "how": "Delivers the video's whole lesson as a short, quotable maxim in the opening seconds, then spends the rest of the video unpacking it."
+  }
+ ],
+ "structure": {
+  "long": [
+   {
+    "beat": "Hook",
+    "share": "0-5%",
+    "what": "A contrarian claim, confession, or crystallized maxim lands in the first line, with direct address to the viewer."
+   },
+   {
+    "beat": "Promise + roadmap",
+    "share": "5-15%",
+    "what": "States plainly what the viewer will walk away with (e.g. '7 things', 'the math behind getting rich') and reframes the premise in one sentence."
+   },
+   {
+    "beat": "Numbered or chronological body",
+    "share": "15-45%",
+    "what": "Delivers the first half of the lesson as ordinal sections ('First... Second... Next...') or as chronological life beats (childhood, first business, crisis). Each new section is signaled by an ordinal marker or a temporal pivot ('Around this time...'). A short personal story or anecdote sits inside each section as proof, not as a separate block."
+   },
+   {
+    "beat": "Mid-video re-hook (vulnerability turn)",
+    "share": "45-60%",
+    "what": "A single vulnerability or crisis story, a breakdown, a regret, a loss, raises the emotional stakes and resets attention before the back half."
+   },
+   {
+    "beat": "Mid-video CTA",
+    "share": "55-65%",
+    "what": "A brief, almost offhand plug for a free resource, roadmap, or program, inserted mid-flow before teaching resumes."
+   },
+   {
+    "beat": "Remaining numbered/chronological body",
+    "share": "65-85%",
+    "what": "Finishes the list or the life story, usually landing on the most costly or most recent lesson."
+   },
+   {
+    "beat": "Close",
+    "share": "85-100%",
+    "what": "Summarizes the lesson in one or two lines, reflects briefly ('that's my two cents'), speaks directly to the viewer's own situation, then gives one final CTA, a link, a keyword, or 'watch this next.'"
+   }
+  ]
+ },
+ "signature_moves": [
+  "Turns the lesson into a numbered list (7 upgrades, 10 priorities, 5 parts) even inside a personal story",
+  "Near-constant direct address to the viewer, including rhetorical check-ins ('right?')",
+  "Uses specific real numbers (dollar figures, ages, dates) as proof instead of vague claims",
+  "Drops a vulnerability or crisis admission exactly once, roughly at the midpoint, to re-hook",
+  "Uses rhetorical questions as transitions between sections rather than stated transitions",
+  "Repeats one key phrase or maxim for emphasis across the video",
+  "Name-drops a mentor, investor, or peer for social proof without dwelling on it",
+  "Mixes short punchy declaratives with long rambling explanatory sentences in the same breath"
+ ],
+ "framing": [
+  "Open with the claim or the confession, never with scene-setting, the disagreement or the honesty is the hook.",
+  "Turn the lesson into a short numbered list even when the content is really one long personal story.",
+  "Use one real vulnerability moment, not several, save it for the middle so it resets attention instead of opening weak.",
+  "Keep sentences close to how he'd actually say them out loud, not how he'd write them.",
+  "Every claim needs a real number, date, or outcome attached to it, not a vague 'it worked.'",
+  "Address the viewer directly and often, as if they are the one person this lesson is for.",
+  "Land the close on one plain piece of advice the viewer can act on today, not a recap of everything said."
+ ],
+ "cta": [
+  "Go get a free resource (roadmap, guide, doc) via a link or a comment keyword",
+  "Apply to a paid program or coaching offer",
+  "Take one small concrete action right now (write the list, rank the priority, pick one thing to change)",
+  "Keep watching, like, subscribe, or go to a specific next video"
+ ],
+ "questions": {
+  "long": [
+   {
+    "beat": "Audience",
+    "ask": "Who is this video for, and what are they feeling right now that makes them need this?"
+   },
+   {
+    "beat": "Hook",
+    "ask": "What is the one belief or claim you hold that most people would disagree with?"
+   },
+   {
+    "beat": "Promise",
+    "ask": "By the end of this video, what should the viewer walk away believing or doing differently?"
+   },
+   {
+    "beat": "Lesson structure",
+    "ask": "Is this lesson really a short numbered list, or a handful of moments in order? Which?"
+   },
+   {
+    "beat": "Early proof",
+    "ask": "What is a real moment from your own life or practice that proves the first part of this lesson?"
+   },
+   {
+    "beat": "Vulnerability turn",
+    "ask": "What is the hardest or most honest thing you could admit about getting this wrong yourself?"
+   },
+   {
+    "beat": "Mid-video offer",
+    "ask": "Is there a resource or program worth mentioning here, and what is the one proof point behind it?"
+   },
+   {
+    "beat": "Later proof",
+    "ask": "What is a second real moment, further along, that proves the rest of the lesson?"
+   },
+   {
+    "beat": "Numbers",
+    "ask": "What specific numbers, dates, or results can you attach to each part of this so it isn't vague?"
+   },
+   {
+    "beat": "Close",
+    "ask": "If the viewer remembers only one sentence from this, what should it be?"
+   },
+   {
+    "beat": "CTA",
+    "ask": "What is the one thing you want the viewer to do right after watching?"
+   }
+  ]
+ }
+}

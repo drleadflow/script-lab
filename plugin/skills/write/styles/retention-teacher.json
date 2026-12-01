@@ -1,0 +1,126 @@
+{
+ "name": "Retention Teacher",
+ "slug": "retention-teacher",
+ "kind": "built-in",
+ "formats": [
+  "short"
+ ],
+ "summary": "A one-to-two minute teaching reel that opens on the viewer's own metric or mistake, flips a belief they hold, then teaches one to three named techniques, each shown as a weak version and a strong version read out loud. It holds attention by withholding the most important technique for last and explaining the psychology in one plain line.",
+ "best_for": "Teaching a tactic or a hidden rule (content, marketing, AI tools, health habits) where you can show a before and after the viewer can feel in a few seconds.",
+ "pace": {
+  "typical_length": "short: 150-290 words / 55-120 s",
+  "sentence_style": "Casual and fast, like talking to one creator friend; short claims followed by a one-line reason; rhetorical questions as bridges ('So what does?', 'Do you feel the difference?'); 'however' and 'but' to reopen the loop; mild profanity and a relatable joke allowed."
+ },
+ "hooks": [
+  {
+   "pattern": "The viewer's metric as the stakes",
+   "how": "Line 1 names the number the viewer cares about (watch time, views, the graph) and what moves it, so the payoff is clear before any teaching."
+  },
+  {
+   "pattern": "Flat contrarian claim plus a check they can do",
+   "how": "States the opposite of common advice in 3 or 4 words, then asks the viewer to open their own analytics to see it for themselves."
+  },
+  {
+   "pattern": "Before/after callout",
+   "how": "Describes the viewer's bad result and the result they want (pointing at an on-screen graph), then promises the one thing that moves them."
+  },
+  {
+   "pattern": "Warning plus platform news",
+   "how": "A 'never do X without this' warning tied to a quiet platform change with a date, which makes it feel urgent and specific."
+  }
+ ],
+ "structure": {
+  "short": [
+   {
+    "beat": "Stakes hook",
+    "share": "0-10%",
+    "what": "The viewer's metric or mistake in line 1, often as a contrarian claim or a warning."
+   },
+   {
+    "beat": "Belief flip",
+    "share": "10-20%",
+    "what": "Name what most people believe, say plainly that it's wrong, and rule out the obvious answers so the real one feels new."
+   },
+   {
+    "beat": "Promise and count",
+    "share": "20-25%",
+    "what": "Promise what they'll be able to do and how many techniques are coming. Optional one-line credibility (years studied, client results)."
+   },
+   {
+    "beat": "Named technique with before/after",
+    "share": "25-75%",
+    "what": "Give each technique a name, read a weak version, then the strong version on the same topic, and ask the viewer to feel the difference."
+   },
+   {
+    "beat": "Why it works",
+    "share": "inside each technique",
+    "what": "One plain line of psychology: it makes it personal, it creates a risk of missing out, it gives a reason to stay."
+   },
+   {
+    "beat": "Reloop to the last one",
+    "share": "between techniques",
+    "what": "'However, that's not enough' or 'most people don't know number 3', so the most important item is held for last."
+   },
+   {
+    "beat": "Keyword close",
+    "share": "last 5-10%",
+    "what": "Comment a single keyword tied to the topic to get the full list or training. Some videos end on the payoff with no CTA."
+   }
+  ]
+ },
+ "signature_moves": [
+  "Every technique gets a short memorable name the viewer can repeat.",
+  "Examples come from a niche outside the teacher's own (landlords, mechanics, email scams), which makes the technique feel portable.",
+  "Points at an on-screen graph or text ('from this to this') instead of describing it.",
+  "Asks the viewer to check their own data, which turns a claim into something they prove themselves.",
+  "One relatable joke per video keeps it human."
+ ],
+ "framing": [
+  "Lead with what the viewer measures, not with what you know.",
+  "Disagree with a popular belief in the first 15 seconds, then earn it.",
+  "Teach by contrast: the weak line and the strong line on the same topic, back to back.",
+  "Name it, show it, explain why it works in one sentence, then move on.",
+  "Hold the most important point for last and say that you're doing it.",
+  "Keep it to one to three techniques; depth beats a long list."
+ ],
+ "cta": [
+  "Comment a one-word keyword tied to the topic to get the full list or training.",
+  "Or end on the payoff with no ask when the video is news or a warning."
+ ],
+ "questions": {
+  "short": [
+   {
+    "beat": "audience",
+    "ask": "Who is this video for, and what number or result are they trying to move?"
+   },
+   {
+    "beat": "belief",
+    "ask": "What do most of them believe about this that's wrong, or not enough?"
+   },
+   {
+    "beat": "proof",
+    "ask": "How do you know? A result, a client, a test, or how long you've been doing it."
+   },
+   {
+    "beat": "technique",
+    "ask": "What is the one to three things you'd teach instead? Give each one a short name."
+   },
+   {
+    "beat": "before-after",
+    "ask": "For each one, give me a weak example and a strong example on the same topic, the way your viewer would actually say it."
+   },
+   {
+    "beat": "why",
+    "ask": "In one sentence, why does the strong version work on people?"
+   },
+   {
+    "beat": "last",
+    "ask": "Which of them is the most important, so we save it for last?"
+   },
+   {
+    "beat": "close",
+    "ask": "What would you send someone who comments a keyword, and what's the keyword?"
+   }
+  ]
+ }
+}
